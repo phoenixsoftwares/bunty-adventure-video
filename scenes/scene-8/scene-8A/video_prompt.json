@@ -1,0 +1,98 @@
+{
+  "shot_id": "8A",
+  "title": "Suitcase?",
+  "scene": {
+    "number": 8,
+    "title": "Guess the Puzzle!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "2:57",
+    "end": "3:07"
+  },
+  "duration_seconds": 10,
+  "duration_change": "8 sec (English) -> 10 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 10,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (2 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/room with chest/room_with_chest_494cf9b0.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    },
+    {
+      "type": "asset",
+      "name": "wooden chest",
+      "path": "assets/wooden chest/Woodenchest_846fbe63.png"
+    }
+  ],
+  "variation_needed": "Dust puff (variation in room with chest/prompt.md)",
+  "characters": [
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Close-up on Bubly, then a close-up of the chest.",
+  "timeline": [
+    {
+      "time": "0–4s",
+      "action": "Bubly taps her chin. A thought bubble pops up showing a sandwich, and she shakes it away."
+    },
+    {
+      "time": "4–6s",
+      "action": "Kid pause: hold here for kids to guess."
+    },
+    {
+      "time": "6–10s",
+      "action": "She shouts her guess, presses the CROCODILE button, and dust puffs into her face."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "5–8.5s",
+      "speaker": "BUBLY",
+      "hindi": "ट्रंक… बिना सामान के… एक खाली सूटकेस!",
+      "roman": "Trunk… bina saamaan ke… ek khaali suitcase!",
+      "meaning": "A trunk… with no luggage… an empty suitcase!",
+      "delivery": "gasp, very sure of herself",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 3.6
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "\"Hmmmm\" music",
+      "\"Pop\" (thought bubble)",
+      "\"BZZZT!\"",
+      "\"POOF!\""
+    ],
+    "music": "Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Thinking and fun, then a big win",
+  "continuity_notes": "After the POOF, Bubly's face is grey with dust.",
+  "prompt": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl in safari hat tapping her chin with a sandwich thought bubble above her head, then pressing the crocodile button on an old wooden chest, a puff of grey dust shooting into her face, comedic. Characters: Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up on Bubly, then a close-up of the chest. Action: (0–4s) Bubly taps her chin. A thought bubble pops up showing a sandwich, and she shakes it away. (4–6s) Kid pause: hold here for kids to guess. (6–10s) She shouts her guess, presses the CROCODILE button, and dust puffs into her face. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 5–8.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; gasp, very sure of herself) says in Hindi: \"ट्रंक… बिना सामान के… एक खाली सूटकेस!\" Only the characters named speak; no narrator, no English speech. Sound effects: \"Hmmmm\" music, \"Pop\" (thought bubble), \"BZZZT!\", \"POOF!\". Background music: Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl in safari hat tapping her chin with a sandwich thought bubble above her head, then pressing the crocodile button on an old wooden chest, a puff of grey dust shooting into her face, comedic. Characters: Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up on Bubly, then a close-up of the chest. Action: (0–4s) Bubly taps her chin. A thought bubble pops up showing a sandwich, and she shakes it away. (4–6s) Kid pause: hold here for kids to guess. (6–10s) She shouts her guess, presses the CROCODILE button, and dust puffs into her face. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 5–8.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; gasp, very sure of herself) says in Hindi: \"Trunk… bina saamaan ke… ek khaali suitcase!\" Only the characters named speak; no narrator, no English speech. Sound effects: \"Hmmmm\" music, \"Pop\" (thought bubble), \"BZZZT!\", \"POOF!\". Background music: Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

@@ -1,0 +1,115 @@
+{
+  "shot_id": "9C",
+  "title": "Treasure Buys Laddoos",
+  "scene": {
+    "number": 9,
+    "title": "The Treasure Map!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:40",
+    "end": "3:49"
+  },
+  "duration_seconds": 9,
+  "duration_change": "7 sec (English) -> 9 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 9,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (1 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/room with chest/room_with_chest_494cf9b0.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    },
+    {
+      "type": "asset",
+      "name": "Unrolled treasure map",
+      "path": "assets/Unrolled treasure map/Unrolledtreasuremap_0e166ca8.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Medium two-shot. The camera circles them as they dance.",
+  "timeline": [
+    {
+      "time": "0–2.5s",
+      "action": "Bubly looks sad for a second."
+    },
+    {
+      "time": "2.5–5s",
+      "action": "She has an idea and gets excited."
+    },
+    {
+      "time": "5–9s",
+      "action": "They high-five and do a silly happy dance in a circle, waving the map."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–1.5s",
+      "speaker": "BUBLY",
+      "hindi": "…लड्डू नहीं हैं।",
+      "roman": "…Laddoo nahi hain.",
+      "meaning": "…It's not laddoos.",
+      "delivery": "sad, droopy",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 1.4
+    },
+    {
+      "time": "2–6s",
+      "speaker": "BUBLY",
+      "hindi": "पर खज़ाने से लड्डू खरीद सकते हैं! ढेर सारे लड्डू!",
+      "roman": "Par khazaane se laddoo khareed sakte hain! Dher saare laddoo!",
+      "meaning": "But we can buy laddoos with treasure! Lots and lots of laddoos!",
+      "delivery": "super excited",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 4.2
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "\"Wah-wah\" sad trombone",
+      "\"SLAP!\" high-five",
+      "Happy dance tune"
+    ],
+    "music": "A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Excitement and celebration",
+  "prompt": "9-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl high-fiving and doing a silly happy dance in a circle waving a treasure map inside an ancient temple room with a sunbeam, joyful. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Medium two-shot. The camera circles them as they dance. Action: (0–2.5s) Bubly looks sad for a second. (2.5–5s) She has an idea and gets excited. (5–9s) They high-five and do a silly happy dance in a circle, waving the map. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–1.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; sad, droopy) says in Hindi: \"…लड्डू नहीं हैं।\" At 2–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; super excited) says in Hindi: \"पर खज़ाने से लड्डू खरीद सकते हैं! ढेर सारे लड्डू!\" Only the characters named speak; no narrator, no English speech. Sound effects: \"Wah-wah\" sad trombone, \"SLAP!\" high-five, Happy dance tune. Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "9-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl high-fiving and doing a silly happy dance in a circle waving a treasure map inside an ancient temple room with a sunbeam, joyful. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Medium two-shot. The camera circles them as they dance. Action: (0–2.5s) Bubly looks sad for a second. (2.5–5s) She has an idea and gets excited. (5–9s) They high-five and do a silly happy dance in a circle, waving the map. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–1.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; sad, droopy) says in Hindi: \"…Laddoo nahi hain.\" At 2–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; super excited) says in Hindi: \"Par khazaane se laddoo khareed sakte hain! Dher saare laddoo!\" Only the characters named speak; no narrator, no English speech. Sound effects: \"Wah-wah\" sad trombone, \"SLAP!\" high-five, Happy dance tune. Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

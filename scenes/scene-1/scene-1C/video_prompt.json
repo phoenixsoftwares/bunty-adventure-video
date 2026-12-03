@@ -1,0 +1,124 @@
+{
+  "shot_id": "1C",
+  "title": "Always Ready",
+  "scene": {
+    "number": 1,
+    "title": "Up in the Sky"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "0:17",
+    "end": "0:31"
+  },
+  "duration_seconds": 14,
+  "duration_change": "8 sec (English) -> 14 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 14,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (6 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/aeroplane cabin/aeroplanecabin_291bd7d1.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane cabin",
+      "path": "assets/aeroplane cabin/aeroplanecabin_291bd7d1.png"
+    },
+    {
+      "type": "asset",
+      "name": "small round backpack",
+      "path": "assets/small round backpack/backpack_fbd9e49a.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    }
+  ],
+  "camera": "Close on Bubly, then a quick pan down to the backpack on Bunty's lap and a push in on the red button.",
+  "timeline": [
+    {
+      "time": "0–3.5s",
+      "action": "Bunty looks at Bubly's outfit, confused."
+    },
+    {
+      "time": "3.5–7s",
+      "action": "Bubly proudly adjusts her safari hat and puffs her chest out."
+    },
+    {
+      "time": "7–14s",
+      "action": "Bunty pats the round denim backpack. The camera pushes in on the big red button and it twinkles."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–4s",
+      "speaker": "BUNTY",
+      "hindi": "जंगल वाले कपड़े क्यों? हम तो नानी के घर जा रहे हैं!",
+      "roman": "Jungle waale kapde kyun? Hum toh Naani ke ghar ja rahe hain!",
+      "meaning": "Why jungle clothes? We're going to Grandma's house!",
+      "delivery": "puzzled",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 4.2
+    },
+    {
+      "time": "4.5–7s",
+      "speaker": "BUBLY",
+      "hindi": "स्मार्ट बबली हमेशा तैयार रहती है!",
+      "roman": "Smart Bubly hamesha taiyaar rehti hai!",
+      "meaning": "Smart Bubly is always ready!",
+      "delivery": "proud, chest out",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.8
+    },
+    {
+      "time": "7.5–12.5s",
+      "speaker": "BUNTY",
+      "hindi": "मैं भी! पापा ने कहा था — ये बटन सिर्फ़ इमरजेंसी में दबाना।",
+      "roman": "Main bhi! Papa ne kaha tha — yeh button sirf emergency mein dabaana.",
+      "meaning": "Me too! Papa said — only press this button in an emergency.",
+      "delivery": "important, patting the bag",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 5.0
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Tiny \"ding!\" sparkle on the red button"
+    ],
+    "music": "Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Happy, bouncy, cosy",
+  "continuity_notes": "Note the \"V.I.B.\" patch on the backpack; this is our setup for Shot 3B.",
+  "prompt": "14-second Pixar-style 3D animated shot for an Indian kids' cartoon. cosy plane cabin, pig girl in safari hat proudly adjusting her hat, baby boy patting a small round denim backpack with a big shiny red button on his lap, close-up push in on the red button, sparkle. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Close on Bubly, then a quick pan down to the backpack on Bunty's lap and a push in on the red button. Action: (0–3.5s) Bunty looks at Bubly's outfit, confused. (3.5–7s) Bubly proudly adjusts her safari hat and puffs her chest out. (7–14s) Bunty pats the round denim backpack. The camera pushes in on the big red button and it twinkles. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–4s, BUNTY (bright, cute little boy voice, confident; puzzled) says in Hindi: \"जंगल वाले कपड़े क्यों? हम तो नानी के घर जा रहे हैं!\" At 4.5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; proud, chest out) says in Hindi: \"स्मार्ट बबली हमेशा तैयार रहती है!\" At 7.5–12.5s, BUNTY (bright, cute little boy voice, confident; important, patting the bag) says in Hindi: \"मैं भी! पापा ने कहा था — ये बटन सिर्फ़ इमरजेंसी में दबाना।\" Only the characters named speak; no narrator, no English speech. Sound effects: Tiny \"ding!\" sparkle on the red button. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "14-second Pixar-style 3D animated shot for an Indian kids' cartoon. cosy plane cabin, pig girl in safari hat proudly adjusting her hat, baby boy patting a small round denim backpack with a big shiny red button on his lap, close-up push in on the red button, sparkle. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Close on Bubly, then a quick pan down to the backpack on Bunty's lap and a push in on the red button. Action: (0–3.5s) Bunty looks at Bubly's outfit, confused. (3.5–7s) Bubly proudly adjusts her safari hat and puffs her chest out. (7–14s) Bunty pats the round denim backpack. The camera pushes in on the big red button and it twinkles. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–4s, BUNTY (bright, cute little boy voice, confident; puzzled) says in Hindi: \"Jungle waale kapde kyun? Hum toh Naani ke ghar ja rahe hain!\" At 4.5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; proud, chest out) says in Hindi: \"Smart Bubly hamesha taiyaar rehti hai!\" At 7.5–12.5s, BUNTY (bright, cute little boy voice, confident; important, patting the bag) says in Hindi: \"Main bhi! Papa ne kaha tha — yeh button sirf emergency mein dabaana.\" Only the characters named speak; no narrator, no English speech. Sound effects: Tiny \"ding!\" sparkle on the red button. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

@@ -1,0 +1,106 @@
+{
+  "shot_id": "7A",
+  "title": "The Chest",
+  "scene": {
+    "number": 7,
+    "title": "The Wooden Chest"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "2:38",
+    "end": "2:45"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/temple interior room/Templeinterior_dfc43bd7.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "temple interior room",
+      "path": "assets/temple interior room/Templeinterior_dfc43bd7.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Wide from the doorway, following them as they walk in slowly.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "They tiptoe into the dim, dusty room."
+    },
+    {
+      "time": "3–5s",
+      "action": "The sunbeam lights up the chest on the stone platform."
+    },
+    {
+      "time": "5–7s",
+      "action": "They gasp and look at each other."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "5–6s",
+      "speaker": "BUNTY & BUBLY",
+      "hindi": "एक संदूक!",
+      "roman": "Ek sandook!",
+      "meaning": "A chest!",
+      "delivery": "gasping together, amazed",
+      "voice": "both together, Bunty's cute little boy voice and Bubly's big dramatic girl voice",
+      "approx_seconds": 0.8
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Echoey footsteps",
+      "Soft mysterious music",
+      "Sparkly \"ting\""
+    ],
+    "music": "Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Mysterious, magical",
+  "continuity_notes": "Use temple interior room/ for the walk-in, and room with chest/ when the chest is revealed.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl tiptoeing into a dim dusty ancient temple room, a sunbeam from the roof lighting an old wooden chest on a round stone platform, floating dust sparkles, mysterious and magical. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide from the doorway, following them as they walk in slowly. Action: (0–3s) They tiptoe into the dim, dusty room. (3–5s) The sunbeam lights up the chest on the stone platform. (5–7s) They gasp and look at each other. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 5–6s, BUNTY & BUBLY (both together, Bunty's cute little boy voice and Bubly's big dramatic girl voice; gasping together, amazed) says in Hindi: \"एक संदूक!\" Only the characters named speak; no narrator, no English speech. Sound effects: Echoey footsteps, Soft mysterious music, Sparkly \"ting\". Background music: Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl tiptoeing into a dim dusty ancient temple room, a sunbeam from the roof lighting an old wooden chest on a round stone platform, floating dust sparkles, mysterious and magical. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide from the doorway, following them as they walk in slowly. Action: (0–3s) They tiptoe into the dim, dusty room. (3–5s) The sunbeam lights up the chest on the stone platform. (5–7s) They gasp and look at each other. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 5–6s, BUNTY & BUBLY (both together, Bunty's cute little boy voice and Bubly's big dramatic girl voice; gasping together, amazed) says in Hindi: \"Ek sandook!\" Only the characters named speak; no narrator, no English speech. Sound effects: Echoey footsteps, Soft mysterious music, Sparkly \"ting\". Background music: Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

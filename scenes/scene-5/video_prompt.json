@@ -1,0 +1,48 @@
+{
+  "scene": 5,
+  "title": "Lost in the Jungle",
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": "1:59 – 2:23",
+  "duration_seconds": 24,
+  "location": "Jungle paths",
+  "mood": "Funny, a little nervous",
+  "summary": "A quick montage of them getting lost: the crocodile, the useless compass, and Bunty being too short to see anything.",
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "music": "Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks.",
+  "how_to_use": "Make each shot separately in Google Flow (Omni Flash, set the length to the shot's duration) using the video_prompt.json in its scene-XX folder, then join them in this order.",
+  "shots": [
+    {
+      "order": 1,
+      "shot_id": "5A",
+      "title": "Wrong Way!",
+      "duration_seconds": 7,
+      "file": "scene-5A/video_prompt.json",
+      "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a baby boy and a pig girl with dried mud spots marching on a jungle path, freezing next to a sleepy green crocodile that opens one eye, both tiptoeing backwards slowly, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide on the path, then a quick push in on the crocodile's eye. Action: (0–3s) They march confidently down the path. (3–4s) They pass a sleeping crocodile, which opens ONE eye. (4–7s) They freeze, then tiptoe backwards slowly in perfect sync. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering, frozen with fear) says in Hindi: \"बिल्कुल… गलत… रास्ता।\" Only the characters named speak; no narrator, no English speech. Sound effects: Bouncy walking music, Music stops, \"Creeeak\" (eye opening), \"plink plink plink\" tiptoe. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    },
+    {
+      "order": 2,
+      "shot_id": "5B",
+      "title": "North Is Everywhere",
+      "duration_seconds": 8,
+      "file": "scene-5B/video_prompt.json",
+      "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl in safari outfit proudly holding up a brass compass with a cute smiling face, the needle spinning very fast like a fan, her confused squinting face, jungle path background. Characters: Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up insert of the compass, then cut to Bubly's face. Action: (0–2.5s) Bubly proudly pulls the brass compass out of her belt pouch. (2.5–4.5s) The needle spins round and round like a fan. (4.5–8s) She shakes it and it spins faster. She squints at it. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squinting, confused but sure) says in Hindi: \"ये कह रहा है… नॉर्थ… हर तरफ़ है!\" Only the characters named speak; no narrator, no English speech. Sound effects: Whirring \"zzzzzzzz\" like a fan. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    },
+    {
+      "order": 3,
+      "shot_id": "5C",
+      "title": "Very Lost, Very Hungry",
+      "duration_seconds": 9,
+      "file": "scene-5C/video_prompt.json",
+      "prompt": "9-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny baby boy on top of a big mossy rock jumping to see over tall jungle plants, still too short, then a pig girl's tummy growling, a small green bird flying out of a bush in fright, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide on the rock, close-up of Bubly's tummy, then the bird. Action: (0–3.5s) Bunty climbs a big rock but he's too short. He jumps, and he's still too short. (3.5–5.5s) He slides down, out of breath. (5.5–9s) Bubly's tummy growls so loudly that a bird in a bush flies away in fright. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 3–6.5s, BUNTY (bright, cute little boy voice, confident; out of breath) says in Hindi: \"बबली… लगता है हम बहुत खो गए हैं।\" At 6.5–8s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; sad, hand on tummy) says in Hindi: \"और बहुत भूखे भी।\" Only the characters named speak; no narrator, no English speech. Sound effects: \"Boing… boing\" jumps, Huge tummy \"GRRRROWWWL\", \"SQUAWK!\" and flapping. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    }
+  ],
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to any shot."
+}

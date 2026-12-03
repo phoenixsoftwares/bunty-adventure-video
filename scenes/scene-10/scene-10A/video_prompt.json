@@ -1,0 +1,121 @@
+{
+  "shot_id": "10A",
+  "title": "Next Stop… Treasure!",
+  "scene": {
+    "number": 10,
+    "title": "To Be Continued…"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:49",
+    "end": "3:56"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/old stone building/stonebuilding_fbfee9af.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "old stone building",
+      "path": "assets/old stone building/stonebuilding_fbfee9af.png"
+    },
+    {
+      "type": "asset",
+      "name": "Unrolled treasure map",
+      "path": "assets/Unrolled treasure map/Unrolledtreasuremap_0e166ca8.png"
+    },
+    {
+      "type": "asset",
+      "name": "compass",
+      "path": "assets/compass/compass_ab684984.png"
+    }
+  ],
+  "variation_needed": "Temple at sunset (variation in old stone building/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Low hero angle as they walk out between the elephants.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "They walk out of the temple, holding the map high. the map should always be in bunty's hand. only one map is in the scene."
+    },
+    {
+      "time": "3–5s",
+      "action": "Bunty points ahead bravely."
+    },
+    {
+      "time": "5–7s",
+      "action": "Bubly turns to the camera and whispers. Her compass is still spinning."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "2–4s",
+      "speaker": "BUNTY",
+      "hindi": "अगला पड़ाव… खज़ाना!",
+      "roman": "Agla padaav… KHAZAANA!",
+      "meaning": "Next stop… TREASURE!",
+      "delivery": "heroic, pointing ahead",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 2.1
+    },
+    {
+      "time": "5–6s",
+      "speaker": "BUBLY",
+      "hindi": "और स्नैक्स भी।",
+      "roman": "Aur snacks bhi.",
+      "meaning": "And snacks too.",
+      "delivery": "whispering to the camera, cheeky",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 0.8
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Heroic adventure theme",
+      "Compass \"zzzzz\""
+    ],
+    "music": "Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Heroic, then sneaky",
+  "continuity_notes": "Sunset lighting from here to the end.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. low hero angle of a baby boy holding up a treasure map and pointing ahead, a pig girl in safari outfit with a spinning compass, walking out of an ancient stone temple between two stone elephants at golden sunset. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Low hero angle as they walk out between the elephants. Action: (0–3s) They walk out of the temple, holding the map high. (3–5s) Bunty points ahead bravely. (5–7s) Bubly turns to the camera and whispers. Her compass is still spinning. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 2–4s, BUNTY (bright, cute little boy voice, confident; heroic, pointing ahead) says in Hindi: \"अगला पड़ाव… खज़ाना!\" At 5–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering to the camera, cheeky) says in Hindi: \"और स्नैक्स भी।\" Only the characters named speak; no narrator, no English speech. Sound effects: Heroic adventure theme, Compass \"zzzzz\". Background music: Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. low hero angle of a baby boy holding up a treasure map and pointing ahead, a pig girl in safari outfit with a spinning compass, walking out of an ancient stone temple between two stone elephants at golden sunset. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Low hero angle as they walk out between the elephants. Action: (0–3s) They walk out of the temple, holding the map high. (3–5s) Bunty points ahead bravely. (5–7s) Bubly turns to the camera and whispers. Her compass is still spinning. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 2–4s, BUNTY (bright, cute little boy voice, confident; heroic, pointing ahead) says in Hindi: \"Agla padaav… KHAZAANA!\" At 5–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering to the camera, cheeky) says in Hindi: \"Aur snacks bhi.\" Only the characters named speak; no narrator, no English speech. Sound effects: Heroic adventure theme, Compass \"zzzzz\". Background music: Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

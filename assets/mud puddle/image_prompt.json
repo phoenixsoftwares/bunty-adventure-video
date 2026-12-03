@@ -1,0 +1,26 @@
+{
+  "asset_name": "mud puddle",
+  "asset_type": "environment",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    4
+  ],
+  "description": "A big squishy mud puddle where they land SPLAT. Bubly calls it a \"mud spa\".",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a big round squishy brown mud puddle on the jungle floor, glossy wet surface, bubbles, mud splashes frozen in mid-air, surrounded by ferns and leaves, cozy funny mood, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": []
+}

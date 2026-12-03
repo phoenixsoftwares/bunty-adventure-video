@@ -1,0 +1,74 @@
+{
+  "shot_id": "3D",
+  "title": "Plop",
+  "scene": {
+    "number": 3,
+    "title": "Bunty the Hero"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:21",
+    "end": "1:28"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/lake with duck/Duck_near_lake_with_plane_94bfe355.png",
+  "reference_images": [
+    {
+      "type": "asset",
+      "name": "lake with duck",
+      "path": "assets/lake with duck/Duck_near_lake_with_plane_94bfe355.png"
+    },
+    {
+      "type": "asset",
+      "name": "grumpy duck",
+      "path": "assets/grumpy duck/duck_59d74ee0.png"
+    }
+  ],
+  "characters": [],
+  "camera": "Far wide shot of the lake, then a quick cut to a close-up of the duck.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "The empty plane glides down and lands with a little splash in the lake."
+    },
+    {
+      "time": "3–5s",
+      "action": "Cut to the yellow duck, glaring."
+    },
+    {
+      "time": "5–7s",
+      "action": "The duck puts its wings on its hips and quacks angrily."
+    }
+  ],
+  "hindi_dialogue": [],
+  "audio": {
+    "sound_effects": [
+      "Distant \"plop\" and splash",
+      "One angry \"QUACK!\"",
+      "Duck sound \"QUACK!\" at 5–7s"
+    ],
+    "music": "Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Rush, then calm and magical",
+  "continuity_notes": "The plane is empty and safe. Bunty and Bubly are not in this shot.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane gently landing in a turquoise jungle lake with a splash, a fluffy yellow duck on a lily pad glaring at it with wings on hips, angry frown, comedic. No main characters in this shot. Camera: Far wide shot of the lake, then a quick cut to a close-up of the duck. Action: (0–3s) The empty plane glides down and lands with a little splash in the lake. (3–5s) Cut to the yellow duck, glaring. (5–7s) The duck puts its wings on its hips and quacks angrily. No dialogue in this shot — nobody speaks. Sound effects: Distant \"plop\" and splash, One angry \"QUACK!\", Duck sound \"QUACK!\" at 5–7s. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane gently landing in a turquoise jungle lake with a splash, a fluffy yellow duck on a lily pad glaring at it with wings on hips, angry frown, comedic. No main characters in this shot. Camera: Far wide shot of the lake, then a quick cut to a close-up of the duck. Action: (0–3s) The empty plane glides down and lands with a little splash in the lake. (3–5s) Cut to the yellow duck, glaring. (5–7s) The duck puts its wings on its hips and quacks angrily. No dialogue in this shot — nobody speaks. Sound effects: Distant \"plop\" and splash, One angry \"QUACK!\", Duck sound \"QUACK!\" at 5–7s. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

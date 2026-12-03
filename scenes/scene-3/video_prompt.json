@@ -1,0 +1,56 @@
+{
+  "scene": 3,
+  "title": "Bunty the Hero",
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": "0:56 – 1:28",
+  "duration_seconds": 32,
+  "location": "Open sky, then the jungle lake far below",
+  "mood": "Rush, then calm and magical",
+  "summary": "Bunty saves Bubly with the parachute. The empty plane lands safely in the lake, which keeps it kid-friendly: nobody gets hurt and the plane just lands.",
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "music": "Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D.",
+  "how_to_use": "Make each shot separately in Google Flow (Omni Flash, set the length to the shot's duration) using the video_prompt.json in its scene-XX folder, then join them in this order.",
+  "shots": [
+    {
+      "order": 1,
+      "shot_id": "3A",
+      "title": "Jump!",
+      "duration_seconds": 7,
+      "file": "scene-3A/video_prompt.json",
+      "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane in the sky with its side door popped open, a baby boy with a round denim backpack pulling a panicking pig girl in a safari outfit out of the door, both tumbling into the sky, wind rushing. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: From outside the plane, looking at the open door. Follow them as they tumble out. Action: (0–2s) The plane door pops open and wind rushes in. (2–4s) Bunty grabs Bubly's hand. She shakes her head and grips her seat. (4–7s) Bunty pulls hard. She pops loose like a cork and they tumble out together. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 1–2s, BUNTY (bright, cute little boy voice, confident; brave, shouting over the wind) says in Hindi: \"कसके पकड़ो!\" At 3–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; panicking, squeaky) says in Hindi: \"नहीं नहीं नहीं नहीईईं!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind roar, Door \"clunk\", \"POP!\" like a cork. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    },
+    {
+      "order": 2,
+      "shot_id": "3B",
+      "title": "POOF!",
+      "duration_seconds": 10,
+      "file": "scene-3B/video_prompt.json",
+      "prompt": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl hugging a baby boy like a koala while falling through blue sky, the boy slamming a red button on his round denim backpack, a huge pink parachute with a cute tiger-cub face bursting open above them. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Falling with them, then a quick zoom in on the button, then wide as the parachute opens above. Action: (0–4.5s) Bubly hugs Bunty like a koala with her eyes squeezed shut. (4.5–5.5s) Bunty slams the red button. (5.5–10s) POOF! The huge pink tiger-face parachute bursts open and they bounce gently to a float. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squeaky, eyes shut, fast) says in Hindi: \"पकड़ लिया! पकड़ लिया! कभी नहीं छोड़ूँगी! कभी नहीं!\" At 5–6s, BUNTY (bright, cute little boy voice, confident; heroic shout, slamming the button) says in Hindi: \"इमरजेंसी!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind, \"BOOP\" (button), Big \"POOF!\", Soft \"BOING\". Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    },
+    {
+      "order": 3,
+      "shot_id": "3C",
+      "title": "Are We in Heaven?",
+      "duration_seconds": 8,
+      "file": "scene-3C/video_prompt.json",
+      "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl floating gently under a huge pink tiger-face parachute above a green jungle, the pig girl opening one eye and smiling, a cute blue and orange butterfly landing on her pink snout, peaceful sky. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: A gentle medium shot that slowly drifts around them while they float. Action: (0–2s) They float slowly. Bubly's eyes are still shut. (2–4s) Bunty answers her. (4–6s) Bubly opens one eye, sees the view and smiles. (6–8s) A butterfly lands on her nose and she giggles. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–1s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; soft, eyes shut) says in Hindi: \"क्या हम स्वर्ग में हैं?\" At 2–4.5s, BUNTY (bright, cute little boy voice, confident; matter-of-fact) says in Hindi: \"नहीं, आसमान में हैं। आँखें खोलो!\" At 5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; amazed, then a little giggle) says in Hindi: \"ऊऊऊह… (हँसी)\" Only the characters named speak; no narrator, no English speech. Sound effects: Soft wind, Butterfly wing flutter, A tiny giggle. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    },
+    {
+      "order": 4,
+      "shot_id": "3D",
+      "title": "Plop",
+      "duration_seconds": 7,
+      "file": "scene-3D/video_prompt.json",
+      "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane gently landing in a turquoise jungle lake with a splash, a fluffy yellow duck on a lily pad glaring at it with wings on hips, angry frown, comedic. No main characters in this shot. Camera: Far wide shot of the lake, then a quick cut to a close-up of the duck. Action: (0–3s) The empty plane glides down and lands with a little splash in the lake. (3–5s) Cut to the yellow duck, glaring. (5–7s) The duck puts its wings on its hips and quacks angrily. No dialogue in this shot — nobody speaks. Sound effects: Distant \"plop\" and splash, One angry \"QUACK!\", Duck sound \"QUACK!\" at 5–7s. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen."
+    }
+  ],
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to any shot."
+}

@@ -1,0 +1,97 @@
+{
+  "shot_id": "9A",
+  "title": "Please Be Laddoos",
+  "scene": {
+    "number": 9,
+    "title": "The Treasure Map!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:25",
+    "end": "3:32"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/room with chest/room_with_chest_494cf9b0.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    }
+  ],
+  "variation_needed": "Chest glowing open (variation in room with chest/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Low angle from behind the chest, looking up at their faces as the lid opens.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "The chest glows gold and the lid creaks open slowly."
+    },
+    {
+      "time": "3–7s",
+      "action": "Sparkles float up, lighting their faces. Bubly is drooling a little."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "3–5.5s",
+      "speaker": "BUBLY",
+      "hindi": "लड्डू हों… प्लीज़ लड्डू हों…",
+      "roman": "Laddoo hon… please laddoo hon…",
+      "meaning": "Let it be laddoos… please be laddoos…",
+      "delivery": "whispering, hopeful, eyes closed",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.3
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Long \"creeeeeak\"",
+      "Rising magical music",
+      "Sparkles"
+    ],
+    "music": "A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Excitement and celebration",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. low angle from behind an old wooden chest opening with a warm golden glow and rising sparkles, lighting up the amazed faces of a baby boy and a hopeful drooling pig girl. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Low angle from behind the chest, looking up at their faces as the lid opens. Action: (0–3s) The chest glows gold and the lid creaks open slowly. (3–7s) Sparkles float up, lighting their faces. Bubly is drooling a little. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 3–5.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering, hopeful, eyes closed) says in Hindi: \"लड्डू हों… प्लीज़ लड्डू हों…\" Only the characters named speak; no narrator, no English speech. Sound effects: Long \"creeeeeak\", Rising magical music, Sparkles. Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. low angle from behind an old wooden chest opening with a warm golden glow and rising sparkles, lighting up the amazed faces of a baby boy and a hopeful drooling pig girl. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Low angle from behind the chest, looking up at their faces as the lid opens. Action: (0–3s) The chest glows gold and the lid creaks open slowly. (3–7s) Sparkles float up, lighting their faces. Bubly is drooling a little. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 3–5.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering, hopeful, eyes closed) says in Hindi: \"Laddoo hon… please laddoo hon…\" Only the characters named speak; no narrator, no English speech. Sound effects: Long \"creeeeeak\", Rising magical music, Sparkles. Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

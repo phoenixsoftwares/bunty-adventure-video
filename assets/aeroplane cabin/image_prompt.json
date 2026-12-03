@@ -1,0 +1,33 @@
+{
+  "asset_name": "aeroplane cabin",
+  "asset_type": "environment",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    1,
+    2
+  ],
+  "description": "Small cosy cabin inside the plane, with two seats by the window. Snacks float around when the plane dips.",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "interior of a tiny cosy cartoon propeller aeroplane cabin, two padded cream seats side by side next to a big round window, warm sunlight coming in, green jungle and clouds visible outside the window, soft fabric textures, 16:9 wide shot, empty seats, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": [
+    {
+      "name": "Zero-gravity moment",
+      "aspect_ratio": "16:9",
+      "prompt": "the same tiny aeroplane cabin with potato chips, a safari hat and a denim cap floating in the air, slightly tilted camera, comedic, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}

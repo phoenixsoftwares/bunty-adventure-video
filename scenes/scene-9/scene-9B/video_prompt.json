@@ -1,0 +1,95 @@
+{
+  "shot_id": "9B",
+  "title": "Treasure Map!",
+  "scene": {
+    "number": 9,
+    "title": "The Treasure Map!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:32",
+    "end": "3:40"
+  },
+  "duration_seconds": 8,
+  "duration_change": "7 sec (English) -> 8 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/treasure map/treasuremap_3977e169.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "asset",
+      "name": "treasure map",
+      "path": "assets/treasure map/treasuremap_3977e169.png"
+    },
+    {
+      "type": "asset",
+      "name": "Unrolled treasure map",
+      "path": "assets/Unrolled treasure map/Unrolledtreasuremap_0e166ca8.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Close-up of Bunty lifting the rolled map, then a top-down insert as it unrolls.",
+  "timeline": [
+    {
+      "time": "0–2.5s",
+      "action": "Bunty lifts out the rolled map tied with red string."
+    },
+    {
+      "time": "2.5–4.5s",
+      "action": "He pulls the string and unrolls it."
+    },
+    {
+      "time": "4.5–8s",
+      "action": "Top-down shot of the map: temple, dotted path, waterfall, monkey mountain, red X."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "4–7s",
+      "speaker": "BUNTY",
+      "hindi": "बबली… ये तो खज़ाने का नक्शा है!",
+      "roman": "Bubly… yeh toh khazaane ka naksha hai!",
+      "meaning": "Bubly… it's a treasure map!",
+      "delivery": "amazed, then excited",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 2.8
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Paper rustling",
+      "Big \"TA-DAAA!\""
+    ],
+    "music": "A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Excitement and celebration",
+  "continuity_notes": "Use the map image as the top-down insert. You can animate a slow zoom from the temple, along the path, to the X.",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy lifting an old rolled parchment tied with red string out of a glowing chest, then a top-down view of an unrolled cartoon treasure map with a temple, dotted path, waterfall, monkey mountain and a big red X. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up of Bunty lifting the rolled map, then a top-down insert as it unrolls. Action: (0–2.5s) Bunty lifts out the rolled map tied with red string. (2.5–4.5s) He pulls the string and unrolls it. (4.5–8s) Top-down shot of the map: temple, dotted path, waterfall, monkey mountain, red X. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–7s, BUNTY (bright, cute little boy voice, confident; amazed, then excited) says in Hindi: \"बबली… ये तो खज़ाने का नक्शा है!\" Only the characters named speak; no narrator, no English speech. Sound effects: Paper rustling, Big \"TA-DAAA!\". Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy lifting an old rolled parchment tied with red string out of a glowing chest, then a top-down view of an unrolled cartoon treasure map with a temple, dotted path, waterfall, monkey mountain and a big red X. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up of Bunty lifting the rolled map, then a top-down insert as it unrolls. Action: (0–2.5s) Bunty lifts out the rolled map tied with red string. (2.5–4.5s) He pulls the string and unrolls it. (4.5–8s) Top-down shot of the map: temple, dotted path, waterfall, monkey mountain, red X. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–7s, BUNTY (bright, cute little boy voice, confident; amazed, then excited) says in Hindi: \"Bubly… yeh toh khazaane ka naksha hai!\" Only the characters named speak; no narrator, no English speech. Sound effects: Paper rustling, Big \"TA-DAAA!\". Background music: A rising magical swell as the chest opens. Treasure Fanfare on the map reveal. A sad trombone, then a happy dance tune. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

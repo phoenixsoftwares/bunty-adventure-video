@@ -1,0 +1,105 @@
+{
+  "shot_id": "4D",
+  "title": "My Hero",
+  "scene": {
+    "number": 4,
+    "title": "The Not-So-Soft Landing"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:51",
+    "end": "1:59"
+  },
+  "duration_seconds": 8,
+  "duration_change": "7 sec (English) -> 8 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/mud puddle/mudpuddle_f33d9790.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "mud puddle",
+      "path": "assets/mud puddle/mudpuddle_f33d9790.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Covered in wet brown mud from head to toe, mud dripping. Bunty's cap is dripping. The backpack is now flat and empty on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Covered in wet brown mud from head to toe, mud dripping. Bunty's cap is dripping. The backpack is now flat and empty on his back."
+    }
+  ],
+  "camera": "Close on Bunty, then wider for the hug.",
+  "timeline": [
+    {
+      "time": "0–3.5s",
+      "action": "Bunty wipes mud off his face and gives Bubly a flat look."
+    },
+    {
+      "time": "3.5–8s",
+      "action": "Bubly sits up and gives him a huge hug, squishing mud everywhere. His cheeks get squished."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–3.5s",
+      "speaker": "BUNTY",
+      "hindi": "\"थैंक यू बंटी, मेरी जान बचाने के लिए…\"",
+      "roman": "\"Thank you Bunty, meri jaan bachaane ke liye…\"",
+      "meaning": "\"Thank you Bunty, for saving my life…\"",
+      "delivery": "flat, hinting, eyebrows raised",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 3.3
+    },
+    {
+      "time": "3.5–6s",
+      "speaker": "BUBLY",
+      "hindi": "थैंक यू, बंटी! तुम मेरे हीरो हो!",
+      "roman": "Thank you, Bunty! Tum mere hero ho!",
+      "meaning": "Thank you, Bunty! You're my hero!",
+      "delivery": "huge, loving, squeezing hug",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.6
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Big squelchy \"SQUISH\"",
+      "Warm \"aww\" sting"
+    ],
+    "music": "Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D)."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Slapstick",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. muddy baby boy wiping his face with a flat look, then a muddy pig girl giving him a huge squishy hug in the mud puddle, his cheeks squished, warm funny moment. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Covered in wet brown mud from head to toe, mud dripping. Bunty's cap is dripping. The backpack is now flat and empty on his back. Camera: Close on Bunty, then wider for the hug. Action: (0–3.5s) Bunty wipes mud off his face and gives Bubly a flat look. (3.5–8s) Bubly sits up and gives him a huge hug, squishing mud everywhere. His cheeks get squished. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–3.5s, BUNTY (bright, cute little boy voice, confident; flat, hinting, eyebrows raised) says in Hindi: \"\"थैंक यू बंटी, मेरी जान बचाने के लिए…\"\" At 3.5–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; huge, loving, squeezing hug) says in Hindi: \"थैंक यू, बंटी! तुम मेरे हीरो हो!\" Only the characters named speak; no narrator, no English speech. Sound effects: Big squelchy \"SQUISH\", Warm \"aww\" sting. Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. muddy baby boy wiping his face with a flat look, then a muddy pig girl giving him a huge squishy hug in the mud puddle, his cheeks squished, warm funny moment. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Covered in wet brown mud from head to toe, mud dripping. Bunty's cap is dripping. The backpack is now flat and empty on his back. Camera: Close on Bunty, then wider for the hug. Action: (0–3.5s) Bunty wipes mud off his face and gives Bubly a flat look. (3.5–8s) Bubly sits up and gives him a huge hug, squishing mud everywhere. His cheeks get squished. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–3.5s, BUNTY (bright, cute little boy voice, confident; flat, hinting, eyebrows raised) says in Hindi: \"\"Thank you Bunty, meri jaan bachaane ke liye…\"\" At 3.5–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; huge, loving, squeezing hug) says in Hindi: \"Thank you, Bunty! Tum mere hero ho!\" Only the characters named speak; no narrator, no English speech. Sound effects: Big squelchy \"SQUISH\", Warm \"aww\" sting. Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

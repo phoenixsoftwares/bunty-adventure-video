@@ -1,0 +1,26 @@
+{
+  "asset_name": "sleepy crocodile",
+  "asset_type": "creature",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    5
+  ],
+  "description": "A sleepy crocodile that opens one eye. It's funny, not scary.",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a cute chubby cartoon crocodile lying lazily by a jungle stream, eyes sleepy, one eye half open, small rounded teeth, green bumpy skin, friendly not scary, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": []
+}

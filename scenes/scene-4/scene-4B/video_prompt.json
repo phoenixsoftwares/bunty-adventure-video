@@ -1,0 +1,107 @@
+{
+  "shot_id": "4B",
+  "title": "Snacks to the Head",
+  "scene": {
+    "number": 4,
+    "title": "The Not-So-Soft Landing"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:35",
+    "end": "1:43"
+  },
+  "duration_seconds": 8,
+  "duration_change": "7 sec (English) -> 8 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/tall jungle tree/Treebranch_370e75f6.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "tall jungle tree",
+      "path": "assets/tall jungle tree/Treebranch_370e75f6.png"
+    },
+    {
+      "type": "asset",
+      "name": "mud puddle",
+      "path": "assets/mud puddle/mudpuddle_f33d9790.png"
+    }
+  ],
+  "variation_needed": "Branch snapping (variation in tall jungle tree/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    }
+  ],
+  "camera": "Close on upside-down Bubly, then a fast tilt down as they fall.",
+  "timeline": [
+    {
+      "time": "0–3.5s",
+      "action": "Bubly's hat slides down over her face and she speaks."
+    },
+    {
+      "time": "3.5–4.5s",
+      "action": "CRACK! The branch snaps."
+    },
+    {
+      "time": "4.5–8s",
+      "action": "They drop straight down. SPLAT into the mud puddle."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–3.5s",
+      "speaker": "BUBLY",
+      "hindi": "बंटी… मेरे पेट के सारे चिप्स सिर में आ गए।",
+      "roman": "Bunty… mere pet ke saare chips sir mein aa gaye.",
+      "meaning": "Bunty… all the chips in my tummy went to my head.",
+      "delivery": "upside down, woozy",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 3.5
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "\"CRACK!\"",
+      "Falling whistle \"wheeeee…\"",
+      "Huge \"SPLAT!\""
+    ],
+    "music": "Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D)."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Slapstick",
+  "continuity_notes": "After this shot, both characters are muddy.",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of an upside-down pig girl with her safari hat sliding over her face, then a tree branch snapping, the baby boy and pig girl falling into a big brown mud puddle with a huge splash. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Close on upside-down Bubly, then a fast tilt down as they fall. Action: (0–3.5s) Bubly's hat slides down over her face and she speaks. (3.5–4.5s) CRACK! The branch snaps. (4.5–8s) They drop straight down. SPLAT into the mud puddle. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–3.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; upside down, woozy) says in Hindi: \"बंटी… मेरे पेट के सारे चिप्स सिर में आ गए।\" Only the characters named speak; no narrator, no English speech. Sound effects: \"CRACK!\", Falling whistle \"wheeeee…\", Huge \"SPLAT!\". Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of an upside-down pig girl with her safari hat sliding over her face, then a tree branch snapping, the baby boy and pig girl falling into a big brown mud puddle with a huge splash. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Close on upside-down Bubly, then a fast tilt down as they fall. Action: (0–3.5s) Bubly's hat slides down over her face and she speaks. (3.5–4.5s) CRACK! The branch snaps. (4.5–8s) They drop straight down. SPLAT into the mud puddle. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–3.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; upside down, woozy) says in Hindi: \"Bunty… mere pet ke saare chips sir mein aa gaye.\" Only the characters named speak; no narrator, no English speech. Sound effects: \"CRACK!\", Falling whistle \"wheeeee…\", Huge \"SPLAT!\". Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

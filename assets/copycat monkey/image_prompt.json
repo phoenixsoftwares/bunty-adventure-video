@@ -1,0 +1,38 @@
+{
+  "asset_name": "copycat monkey",
+  "asset_type": "creature",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    4,
+    10
+  ],
+  "description": "A cheeky monkey who copies Bunty and Bubly hanging upside down. He secretly follows them at the end, which sets up Episode 2.",
+  "image_settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "1024x1024",
+    "background": "plain light grey background (easy to cut out)",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a cheeky cartoon jungle monkey, small brown furry body, big curious eyes, long curly tail, mischievous grin, full body, isolated on plain light grey background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not scary, not realistic photo, no blur",
+  "variations": [
+    {
+      "name": "Upside down copy",
+      "aspect_ratio": "16:9",
+      "prompt": "the same cheeky monkey hanging upside down from a tree branch by its tail, copying a pose, funny face, jungle background, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    },
+    {
+      "name": "Spying behind bush",
+      "aspect_ratio": "16:9",
+      "prompt": "the same cheeky monkey peeking out from behind a big green jungle bush, sneaky grin, golden sunset light, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}

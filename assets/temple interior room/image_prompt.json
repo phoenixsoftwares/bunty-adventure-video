@@ -1,0 +1,28 @@
+{
+  "asset_name": "temple interior room",
+  "asset_type": "environment",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    7,
+    8,
+    9
+  ],
+  "description": "A dim, dusty room inside the old temple, with sunbeams coming through cracks in the roof. The chest sits in the middle.",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "interior of an ancient stone temple room, dim and dusty, bright sunbeams shining through cracks in the roof, floating dust sparkles, carved stone walls with vines creeping in, empty space in the centre of the floor, mysterious but friendly, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": []
+}

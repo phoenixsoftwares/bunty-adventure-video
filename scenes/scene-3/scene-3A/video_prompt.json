@@ -1,0 +1,112 @@
+{
+  "shot_id": "3A",
+  "title": "Jump!",
+  "scene": {
+    "number": 3,
+    "title": "Bunty the Hero"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "0:56",
+    "end": "1:03"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/aeroplane/plane_43c67baa.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane",
+      "path": "assets/aeroplane/plane_43c67baa.png"
+    }
+  ],
+  "variation_needed": "Door open (variation in aeroplane/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    }
+  ],
+  "camera": "From outside the plane, looking at the open door. Follow them as they tumble out.",
+  "timeline": [
+    {
+      "time": "0–2s",
+      "action": "The plane door pops open and wind rushes in."
+    },
+    {
+      "time": "2–4s",
+      "action": "Bunty grabs Bubly's hand. She shakes her head and grips her seat."
+    },
+    {
+      "time": "4–7s",
+      "action": "Bunty pulls hard. She pops loose like a cork and they tumble out together."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "1–2s",
+      "speaker": "BUNTY",
+      "hindi": "कसके पकड़ो!",
+      "roman": "Kaske pakdo!",
+      "meaning": "Hold on tight!",
+      "delivery": "brave, shouting over the wind",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 1.2
+    },
+    {
+      "time": "3–5s",
+      "speaker": "BUBLY",
+      "hindi": "नहीं नहीं नहीं नहीईईं!",
+      "roman": "Nahi nahi nahi nahiiiii!",
+      "meaning": "No no no NOOO!",
+      "delivery": "panicking, squeaky",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.0
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Wind roar",
+      "Door \"clunk\"",
+      "\"POP!\" like a cork"
+    ],
+    "music": "Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Rush, then calm and magical",
+  "continuity_notes": "Bunty wears the backpack on his back from here on.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane in the sky with its side door popped open, a baby boy with a round denim backpack pulling a panicking pig girl in a safari outfit out of the door, both tumbling into the sky, wind rushing. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: From outside the plane, looking at the open door. Follow them as they tumble out. Action: (0–2s) The plane door pops open and wind rushes in. (2–4s) Bunty grabs Bubly's hand. She shakes her head and grips her seat. (4–7s) Bunty pulls hard. She pops loose like a cork and they tumble out together. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 1–2s, BUNTY (bright, cute little boy voice, confident; brave, shouting over the wind) says in Hindi: \"कसके पकड़ो!\" At 3–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; panicking, squeaky) says in Hindi: \"नहीं नहीं नहीं नहीईईं!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind roar, Door \"clunk\", \"POP!\" like a cork. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a tiny red propeller plane in the sky with its side door popped open, a baby boy with a round denim backpack pulling a panicking pig girl in a safari outfit out of the door, both tumbling into the sky, wind rushing. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: From outside the plane, looking at the open door. Follow them as they tumble out. Action: (0–2s) The plane door pops open and wind rushes in. (2–4s) Bunty grabs Bubly's hand. She shakes her head and grips her seat. (4–7s) Bunty pulls hard. She pops loose like a cork and they tumble out together. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 1–2s, BUNTY (bright, cute little boy voice, confident; brave, shouting over the wind) says in Hindi: \"Kaske pakdo!\" At 3–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; panicking, squeaky) says in Hindi: \"Nahi nahi nahi nahiiiii!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind roar, Door \"clunk\", \"POP!\" like a cork. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

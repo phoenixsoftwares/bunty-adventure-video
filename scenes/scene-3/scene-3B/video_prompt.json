@@ -1,0 +1,118 @@
+{
+  "shot_id": "3B",
+  "title": "POOF!",
+  "scene": {
+    "number": 3,
+    "title": "Bunty the Hero"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:03",
+    "end": "1:13"
+  },
+  "duration_seconds": 10,
+  "duration_change": "7 sec (English) -> 10 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 10,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (2 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/small round backpack/backpack_fbd9e49a.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "small round backpack",
+      "path": "assets/small round backpack/backpack_fbd9e49a.png"
+    },
+    {
+      "type": "asset",
+      "name": "huge pink parachute",
+      "path": "assets/huge pink parachute/parachute_48295285.png"
+    }
+  ],
+  "variation_needed": "Parachute popping open (variation in huge pink parachute/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    }
+  ],
+  "camera": "Falling with them, then a quick zoom in on the button, then wide as the parachute opens above.",
+  "timeline": [
+    {
+      "time": "0–4.5s",
+      "action": "Bubly hugs Bunty like a koala with her eyes squeezed shut."
+    },
+    {
+      "time": "4.5–5.5s",
+      "action": "Bunty slams the red button."
+    },
+    {
+      "time": "5.5–10s",
+      "action": "POOF! The huge pink tiger-face parachute bursts open and they bounce gently to a float."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–5s",
+      "speaker": "BUBLY",
+      "hindi": "पकड़ लिया! पकड़ लिया! कभी नहीं छोड़ूँगी! कभी नहीं!",
+      "roman": "Pakad liya! Pakad liya! Kabhi nahi chhodungi! Kabhi nahi!",
+      "meaning": "Got it! Got it! I'll never let go! Never!",
+      "delivery": "squeaky, eyes shut, fast",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 4.8
+    },
+    {
+      "time": "5–6s",
+      "speaker": "BUNTY",
+      "hindi": "इमरजेंसी!",
+      "roman": "Emergency!",
+      "meaning": "Emergency!",
+      "delivery": "heroic shout, slamming the button",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 1.0
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Wind",
+      "\"BOOP\" (button)",
+      "Big \"POOF!\"",
+      "Soft \"BOING\""
+    ],
+    "music": "Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Rush, then calm and magical",
+  "continuity_notes": "The music switches to the Floaty Sky Waltz on the POOF.",
+  "prompt": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl hugging a baby boy like a koala while falling through blue sky, the boy slamming a red button on his round denim backpack, a huge pink parachute with a cute tiger-cub face bursting open above them. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Falling with them, then a quick zoom in on the button, then wide as the parachute opens above. Action: (0–4.5s) Bubly hugs Bunty like a koala with her eyes squeezed shut. (4.5–5.5s) Bunty slams the red button. (5.5–10s) POOF! The huge pink tiger-face parachute bursts open and they bounce gently to a float. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squeaky, eyes shut, fast) says in Hindi: \"पकड़ लिया! पकड़ लिया! कभी नहीं छोड़ूँगी! कभी नहीं!\" At 5–6s, BUNTY (bright, cute little boy voice, confident; heroic shout, slamming the button) says in Hindi: \"इमरजेंसी!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind, \"BOOP\" (button), Big \"POOF!\", Soft \"BOING\". Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl hugging a baby boy like a koala while falling through blue sky, the boy slamming a red button on his round denim backpack, a huge pink parachute with a cute tiger-cub face bursting open above them. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Falling with them, then a quick zoom in on the button, then wide as the parachute opens above. Action: (0–4.5s) Bubly hugs Bunty like a koala with her eyes squeezed shut. (4.5–5.5s) Bunty slams the red button. (5.5–10s) POOF! The huge pink tiger-face parachute bursts open and they bounce gently to a float. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squeaky, eyes shut, fast) says in Hindi: \"Pakad liya! Pakad liya! Kabhi nahi chhodungi! Kabhi nahi!\" At 5–6s, BUNTY (bright, cute little boy voice, confident; heroic shout, slamming the button) says in Hindi: \"Emergency!\" Only the characters named speak; no narrator, no English speech. Sound effects: Wind, \"BOOP\" (button), Big \"POOF!\", Soft \"BOING\". Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

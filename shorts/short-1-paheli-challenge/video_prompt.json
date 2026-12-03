@@ -1,0 +1,149 @@
+{
+  "short_id": "short-1",
+  "title": "पहेली चैलेंज! 🐘 क्या आप बता सकते हो?",
+  "series": "Bunty & Bubly",
+  "based_on": "Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "duration_seconds": 15,
+  "idea": "Bunty asks the viewer a riddle straight to camera. Bubly guesses a food, as always. Then they shout the answer together. It's quick, funny, and invites kids to guess.",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 15,
+    "orientation": "portrait 9:16",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make 8 seconds, then use Extend for the remaining 7, or use Omni Flash."
+  },
+  "output": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    },
+    {
+      "type": "asset",
+      "name": "wooden chest",
+      "path": "assets/wooden chest/Woodenchest_846fbe63.png"
+    },
+    {
+      "type": "asset",
+      "name": "stone elephant statue",
+      "path": "assets/stone elephant statue/Stoneelephant_55ae2b49.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail."
+    }
+  ],
+  "look_in_short": "Clean, no mud.",
+  "location": "Inside the ancient stone temple room with the wooden chest, sunbeam from the roof",
+  "timeline": [
+    {
+      "time": "0–2s",
+      "action": "Close-up: Bunty pops into frame right in front of the camera, finger raised, cheeky grin. The glowing chest is behind him."
+    },
+    {
+      "time": "2–7s",
+      "action": "Bunty leans towards the camera and asks the riddle like a quiz host, eyebrows wiggling. He holds his arm in front of his nose like a trunk and flaps his ears as a hint."
+    },
+    {
+      "time": "7–9.5s",
+      "action": "Bubly squeezes into frame from the side, very sure of herself, eyes shining, and shouts her guess."
+    },
+    {
+      "time": "9.5–10.5s",
+      "action": "Bunty stares at her, unimpressed. Tiny pause."
+    },
+    {
+      "time": "10.5–13s",
+      "action": "Both do the elephant pose and shout the answer together. The chest behind them bursts open with golden sparkles."
+    },
+    {
+      "time": "13–15s",
+      "action": "END CARD: see below."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–2s",
+      "speaker": "BUNTY",
+      "hindi": "एक पहेली!",
+      "roman": "Ek paheli!",
+      "meaning": "A riddle!",
+      "delivery": "excited, to camera",
+      "voice": "bright, cute little boy voice, confident"
+    },
+    {
+      "time": "2–7s",
+      "speaker": "BUNTY",
+      "hindi": "सूँड है लंबी, कान हैं बड़े… बताओ, मैं कौन?",
+      "roman": "Soond hai lambi, kaan hain bade… batao, main kaun?",
+      "meaning": "My trunk is long, my ears are big… tell me, who am I?",
+      "delivery": "like a quiz host, playful, slow",
+      "voice": "bright, cute little boy voice, confident"
+    },
+    {
+      "time": "7–9.5s",
+      "speaker": "BUBLY",
+      "hindi": "समोसा!",
+      "roman": "Samosa!",
+      "meaning": "Samosa!",
+      "delivery": "totally sure, dreamy about food",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food"
+    },
+    {
+      "time": "10.5–13s",
+      "speaker": "BUNTY & BUBLY",
+      "hindi": "हाथी!",
+      "roman": "Haathi!",
+      "meaning": "Elephant!",
+      "delivery": "together, loud and happy, after a trumpet sound",
+      "voice": "both together"
+    }
+  ],
+  "end_card": {
+    "time": "13–15s",
+    "duration_seconds": 2,
+    "text": "पूरा एपिसोड देखें 👉 चैनल पर!",
+    "background": "the two of them waving goodbye side by side in front of a bright jungle-green background with soft golden sparkles",
+    "text_style": "big bold rounded golden-yellow letters, dark brown outline, bouncy pop-in, top of frame",
+    "fallback": "If Flow misspells the Hindi, generate the short without the card text and add the text in your video editor for the last 2 seconds."
+  },
+  "audio": {
+    "sound_effects": [
+      "Pop sound as Bunty enters",
+      "Quiz 'tick tick' under the riddle",
+      "'Wah-wah' comedy sting after Bubly's guess",
+      "Elephant trumpet 'PAAAWOOO!'",
+      "Chest opening sparkle 'ta-da!'",
+      "Cheerful 'ding' on the end card"
+    ],
+    "music": "Playful 'Puzzle Think' music: ticking clock with marimba, then a big happy fanfare on the answer."
+  },
+  "hook": "The first second is Bunty's face plus 'एक पहेली!', which stops kids from scrolling past. Pausing before Bubly's guess also gives viewers time to guess.",
+  "prompt": "15-second vertical 9:16 YouTube Short, Pixar-style 3D animated cartoon for Indian kids, starring Bunty and Bubly. Location: Inside the ancient stone temple room with the wooden chest, sunbeam from the roof. Characters: Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look: Clean, no mud. Framing: vertical 9:16, characters large and centred, close-ups, fast lively cuts. Action: (0–2s) Close-up: Bunty pops into frame right in front of the camera, finger raised, cheeky grin. The glowing chest is behind him. (2–7s) Bunty leans towards the camera and asks the riddle like a quiz host, eyebrows wiggling. He holds his arm in front of his nose like a trunk and flaps his ears as a hint. (7–9.5s) Bubly squeezes into frame from the side, very sure of herself, eyes shining, and shouts her guess. (9.5–10.5s) Bunty stares at her, unimpressed. Tiny pause. (10.5–13s) Both do the elephant pose and shout the answer together. The chest behind them bursts open with golden sparkles. END CARD (13–15s): The shot changes to the two of them waving goodbye side by side in front of a bright jungle-green background with soft golden sparkles. At the top of the frame, big bold Hindi text appears with a bouncy pop-in animation, in thick rounded golden-yellow letters with a dark brown outline, spelled exactly: \"पूरा एपिसोड देखें 👉 चैनल पर!\" — Devanagari script, correct spelling, very easy to read. The pointing-hand emoji 👉 sits between the words. This is the ONLY text in the video. No speech during the card. DIALOGUE — spoken in HINDI only, word for word exactly as written, accurate lip-sync, natural Indian Hindi accent, clear for kids: At 0–2s, BUNTY (bright, cute little boy voice, confident; excited, to camera) says in Hindi: \"एक पहेली!\" At 2–7s, BUNTY (bright, cute little boy voice, confident; like a quiz host, playful, slow) says in Hindi: \"सूँड है लंबी, कान हैं बड़े… बताओ, मैं कौन?\" At 7–9.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; totally sure, dreamy about food) says in Hindi: \"समोसा!\" At 10.5–13s, BUNTY & BUBLY (both together; together, loud and happy, after a trumpet sound) say in Hindi: \"हाथी!\" No narrator, no English speech. Sound effects: Pop sound as Bunty enters, Quiz 'tick tick' under the riddle, 'Wah-wah' comedy sting after Bubly's guess, Elephant trumpet 'PAAAWOOO!', Chest opening sparkle 'ta-da!', Cheerful 'ding' on the end card. Music: Playful 'Puzzle Think' music: ticking clock with marimba, then a big happy fanfare on the answer. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, very expressive cartoon faces, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no subtitles. The only on-screen text allowed is the end card title.",
+  "prompt_roman_backup": "15-second vertical 9:16 YouTube Short, Pixar-style 3D animated cartoon for Indian kids, starring Bunty and Bubly. Location: Inside the ancient stone temple room with the wooden chest, sunbeam from the roof. Characters: Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look: Clean, no mud. Framing: vertical 9:16, characters large and centred, close-ups, fast lively cuts. Action: (0–2s) Close-up: Bunty pops into frame right in front of the camera, finger raised, cheeky grin. The glowing chest is behind him. (2–7s) Bunty leans towards the camera and asks the riddle like a quiz host, eyebrows wiggling. He holds his arm in front of his nose like a trunk and flaps his ears as a hint. (7–9.5s) Bubly squeezes into frame from the side, very sure of herself, eyes shining, and shouts her guess. (9.5–10.5s) Bunty stares at her, unimpressed. Tiny pause. (10.5–13s) Both do the elephant pose and shout the answer together. The chest behind them bursts open with golden sparkles. END CARD (13–15s): The shot changes to the two of them waving goodbye side by side in front of a bright jungle-green background with soft golden sparkles. At the top of the frame, big bold Hindi text appears with a bouncy pop-in animation, in thick rounded golden-yellow letters with a dark brown outline, spelled exactly: \"पूरा एपिसोड देखें 👉 चैनल पर!\" — Devanagari script, correct spelling, very easy to read. The pointing-hand emoji 👉 sits between the words. This is the ONLY text in the video. No speech during the card. DIALOGUE — spoken in HINDI only, word for word exactly as written, accurate lip-sync, natural Indian Hindi accent, clear for kids: At 0–2s, BUNTY (bright, cute little boy voice, confident; excited, to camera) says in Hindi: \"Ek paheli!\" At 2–7s, BUNTY (bright, cute little boy voice, confident; like a quiz host, playful, slow) says in Hindi: \"Soond hai lambi, kaan hain bade… batao, main kaun?\" At 7–9.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; totally sure, dreamy about food) says in Hindi: \"Samosa!\" At 10.5–13s, BUNTY & BUBLY (both together; together, loud and happy, after a trumpet sound) say in Hindi: \"Haathi!\" No narrator, no English speech. Sound effects: Pop sound as Bunty enters, Quiz 'tick tick' under the riddle, 'Wah-wah' comedy sting after Bubly's guess, Elephant trumpet 'PAAAWOOO!', Chest opening sparkle 'ta-da!', Cheerful 'ding' on the end card. Music: Playful 'Puzzle Think' music: ticking clock with marimba, then a big happy fanfare on the answer. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, very expressive cartoon faces, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no subtitles. The only on-screen text allowed is the end card title.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, subtitles, captions, misspelled Hindi text, extra text, English text, English speech, wrong language, realistic photo, live action, scary, dark, violence, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, horizontal framing",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge or sparkle icon. The only on-screen text is the end card."
+}

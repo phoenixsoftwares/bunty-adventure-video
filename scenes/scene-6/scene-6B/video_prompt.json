@@ -1,0 +1,119 @@
+{
+  "shot_id": "6B",
+  "title": "Food House?",
+  "scene": {
+    "number": 6,
+    "title": "The Old Building"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "2:30",
+    "end": "2:38"
+  },
+  "duration_seconds": 8,
+  "duration_change": "7 sec (English) -> 8 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/old stone building/stonebuilding_fbfee9af.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "old stone building",
+      "path": "assets/old stone building/stonebuilding_fbfee9af.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Medium two-shot in front of the temple.",
+  "timeline": [
+    {
+      "time": "0–2.5s",
+      "action": "Bubly hides behind Bunty, even though she is twice his size."
+    },
+    {
+      "time": "2.5–4.5s",
+      "action": "Bunty has an idea."
+    },
+    {
+      "time": "4.5–8s",
+      "action": "Bubly instantly turns brave and marches ahead towards the door, swinging her arms."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–2s",
+      "speaker": "BUBLY",
+      "hindi": "कहीं ये भूत बंगला तो नहीं?",
+      "roman": "Kahin yeh bhoot bangla toh nahi?",
+      "meaning": "What if it's a ghost house?",
+      "delivery": "scared, squeaky, hiding",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.1
+    },
+    {
+      "time": "2.5–4.5s",
+      "speaker": "BUNTY",
+      "hindi": "शायद ये खाने का बंगला हो!",
+      "roman": "Shaayad yeh khaane ka bangla ho!",
+      "meaning": "Maybe it's a food house!",
+      "delivery": "cheeky",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 2.1
+    },
+    {
+      "time": "5–7s",
+      "speaker": "BUBLY",
+      "hindi": "तो पहले क्यों नहीं बताया!",
+      "roman": "Toh pehle kyun nahi bataaya!",
+      "meaning": "Then why didn't you say so!",
+      "delivery": "suddenly brave, marching",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.0
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Spooky \"ooOOoo\"",
+      "Brave marching drum"
+    ],
+    "music": "Temple Mystery: soft choir \"oooh\" and wind chimes. It turns spooky on \"ghost house\", then into a brave marching drum on \"food house\"."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Wonder, then comedy",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. a big round pig girl hiding behind a tiny baby boy in front of an old stone temple, then marching bravely towards the doorway swinging her arms, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Medium two-shot in front of the temple. Action: (0–2.5s) Bubly hides behind Bunty, even though she is twice his size. (2.5–4.5s) Bunty has an idea. (4.5–8s) Bubly instantly turns brave and marches ahead towards the door, swinging her arms. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–2s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; scared, squeaky, hiding) says in Hindi: \"कहीं ये भूत बंगला तो नहीं?\" At 2.5–4.5s, BUNTY (bright, cute little boy voice, confident; cheeky) says in Hindi: \"शायद ये खाने का बंगला हो!\" At 5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; suddenly brave, marching) says in Hindi: \"तो पहले क्यों नहीं बताया!\" Only the characters named speak; no narrator, no English speech. Sound effects: Spooky \"ooOOoo\", Brave marching drum. Background music: Temple Mystery: soft choir \"oooh\" and wind chimes. It turns spooky on \"ghost house\", then into a brave marching drum on \"food house\". Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. a big round pig girl hiding behind a tiny baby boy in front of an old stone temple, then marching bravely towards the doorway swinging her arms, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Medium two-shot in front of the temple. Action: (0–2.5s) Bubly hides behind Bunty, even though she is twice his size. (2.5–4.5s) Bunty has an idea. (4.5–8s) Bubly instantly turns brave and marches ahead towards the door, swinging her arms. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–2s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; scared, squeaky, hiding) says in Hindi: \"Kahin yeh bhoot bangla toh nahi?\" At 2.5–4.5s, BUNTY (bright, cute little boy voice, confident; cheeky) says in Hindi: \"Shaayad yeh khaane ka bangla ho!\" At 5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; suddenly brave, marching) says in Hindi: \"Toh pehle kyun nahi bataaya!\" Only the characters named speak; no narrator, no English speech. Sound effects: Spooky \"ooOOoo\", Brave marching drum. Background music: Temple Mystery: soft choir \"oooh\" and wind chimes. It turns spooky on \"ghost house\", then into a brave marching drum on \"food house\". Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

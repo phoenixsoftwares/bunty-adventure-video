@@ -1,0 +1,65 @@
+{
+  "asset_name": "Unrolled treasure map",
+  "asset_type": "prop",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    9,
+    10
+  ],
+  "description": "The treasure map opened up, for the Scene 9 close-up when Bunty unrolls it. It's the same parchment as the rolled map (treasure map folder). A dotted path starts at the old temple, goes past a waterfall and a monkey-head mountain, and ends at a big red X. These landmarks set up Episode 2.",
+  "reference_image": "assets/treasure map/treasuremap_3977e169.png (match the paper colour, torn edges and red string)",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "plain light grey background around the map (easy to cut out)",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation (map drawings in a hand-drawn ink and watercolour look)",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours, warm aged parchment tones",
+    "rendering": "subsurface scattering, highly detailed paper texture, 8k render",
+    "mood": "cute, friendly, exciting, kid-safe"
+  },
+  "map_landmarks": [
+    {
+      "order": 1,
+      "landmark": "old stone temple with two elephant statues",
+      "note": "start point - where Bunty and Bubly are now"
+    },
+    {
+      "order": 2,
+      "landmark": "dotted path through round jungle trees"
+    },
+    {
+      "order": 3,
+      "landmark": "tall blue waterfall"
+    },
+    {
+      "order": 4,
+      "landmark": "mountain shaped like a grinning monkey's head",
+      "note": "links to the copycat monkey"
+    },
+    {
+      "order": 5,
+      "landmark": "big bold red X",
+      "note": "the treasure - Episode 2"
+    }
+  ],
+  "prompt": "an old unrolled cartoon treasure map lying flat, top-down view, filling most of the frame, aged yellowed parchment with torn wavy edges and slightly curled corners, a loose red string lying beside it, hand-drawn in brown ink with soft watercolour colours: at the bottom left a small vine-covered stone temple with two tiny elephant statues (the starting point), a dotted path winding through cute round jungle trees, past a tall blue waterfall, past a big mountain shaped like a grinning monkey's head, ending at a big bold red X at the top right, a small compass rose in one corner, tiny doodles of palm trees and a little river, no words, no letters, no numbers, plain light grey background around the map, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no words, no letters, no numbers, no watermark, no logo, not scary, not realistic photo, no blur, no modern map style",
+  "variations": [
+    {
+      "name": "Unrolling",
+      "aspect_ratio": "16:9",
+      "prompt": "the same old parchment treasure map half unrolled, one side still curled into a roll, the red string falling away, golden sparkles floating up from the paper, a glimpse of the dotted path and red X, plain light grey background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    },
+    {
+      "name": "Red X close-up",
+      "aspect_ratio": "16:9",
+      "prompt": "close-up of the corner of the old parchment treasure map showing the end of the dotted path and a big bold red X, glowing slightly, hand-drawn ink and watercolour look, no words, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ],
+  "edit_tip": "Image tools often add fake writing to maps. If you see letters or words, use this edit: 'Remove all text, letters and words from the map. Keep all the drawings, the dotted path and the red X exactly the same.'"
+}

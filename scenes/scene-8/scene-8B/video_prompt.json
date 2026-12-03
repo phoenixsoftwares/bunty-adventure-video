@@ -1,0 +1,115 @@
+{
+  "shot_id": "8B",
+  "title": "Not a Suitcase",
+  "scene": {
+    "number": 8,
+    "title": "Guess the Puzzle!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:07",
+    "end": "3:17"
+  },
+  "duration_seconds": 10,
+  "duration_change": "7 sec (English) -> 10 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 10,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (2 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/room with chest/room_with_chest_494cf9b0.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    },
+    {
+      "type": "asset",
+      "name": "old stone building",
+      "path": "assets/old stone building/stonebuilding_fbfee9af.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Close on dusty Bubly, then on Bunty. Follow his look to the stone elephants outside the doorway.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "Bubly coughs out a little cloud of dust."
+    },
+    {
+      "time": "3–5.5s",
+      "action": "Bunty giggles, then thinks."
+    },
+    {
+      "time": "5.5–10s",
+      "action": "He turns and sees the stone elephants through the doorway. His eyes go wide."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–2s",
+      "speaker": "BUBLY",
+      "hindi": "…ये सूटकेस नहीं था।",
+      "roman": "…Yeh suitcase nahi tha.",
+      "meaning": "…That was not a suitcase.",
+      "delivery": "dusty, coughing",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 1.9
+    },
+    {
+      "time": "3–8.5s",
+      "speaker": "BUNTY",
+      "hindi": "ट्रंक… बड़े कान… बबली! किसके पास सूँड और बड़े कान होते हैं?",
+      "roman": "Trunk… bade kaan… Bubly! Kiske paas soond aur bade kaan hote hain?",
+      "meaning": "Trunk… big ears… Bubly! Who has a trunk and big ears?",
+      "delivery": "thinking, then excited",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 5.5
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Small cough \"puff\"",
+      "\"AHA!\" sting"
+    ],
+    "music": "Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Thinking and fun, then a big win",
+  "continuity_notes": "The elephants should look exactly like old stone building/stonebuilding_fbfee9af.png.",
+  "prompt": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. dusty pig girl coughing a little cloud, baby boy giggling then turning to look through a temple doorway at a standing stone elephant statue with a raised trunk, eyes wide with an idea. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close on dusty Bubly, then on Bunty. Follow his look to the stone elephants outside the doorway. Action: (0–3s) Bubly coughs out a little cloud of dust. (3–5.5s) Bunty giggles, then thinks. (5.5–10s) He turns and sees the stone elephants through the doorway. His eyes go wide. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–2s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; dusty, coughing) says in Hindi: \"…ये सूटकेस नहीं था।\" At 3–8.5s, BUNTY (bright, cute little boy voice, confident; thinking, then excited) says in Hindi: \"ट्रंक… बड़े कान… बबली! किसके पास सूँड और बड़े कान होते हैं?\" Only the characters named speak; no narrator, no English speech. Sound effects: Small cough \"puff\", \"AHA!\" sting. Background music: Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. dusty pig girl coughing a little cloud, baby boy giggling then turning to look through a temple doorway at a standing stone elephant statue with a raised trunk, eyes wide with an idea. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close on dusty Bubly, then on Bunty. Follow his look to the stone elephants outside the doorway. Action: (0–3s) Bubly coughs out a little cloud of dust. (3–5.5s) Bunty giggles, then thinks. (5.5–10s) He turns and sees the stone elephants through the doorway. His eyes go wide. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–2s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; dusty, coughing) says in Hindi: \"…Yeh suitcase nahi tha.\" At 3–8.5s, BUNTY (bright, cute little boy voice, confident; thinking, then excited) says in Hindi: \"Trunk… bade kaan… Bubly! Kiske paas soond aur bade kaan hote hain?\" Only the characters named speak; no narrator, no English speech. Sound effects: Small cough \"puff\", \"AHA!\" sting. Background music: Puzzle Think: ticking clock with marimba. A buzzer for the wrong answer. A big trumpet and a \"ta-da\" for ELEPHANT. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

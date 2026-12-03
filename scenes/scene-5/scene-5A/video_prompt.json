@@ -1,0 +1,107 @@
+{
+  "shot_id": "5A",
+  "title": "Wrong Way!",
+  "scene": {
+    "number": 5,
+    "title": "Lost in the Jungle"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:59",
+    "end": "2:06"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/jungle path/junglepath_757eb774.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "jungle path",
+      "path": "assets/jungle path/junglepath_757eb774.png"
+    },
+    {
+      "type": "asset",
+      "name": "sleepy crocodile",
+      "path": "assets/sleepy crocodile/Crocodile_65eb1c2d.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Wide on the path, then a quick push in on the crocodile's eye.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "They march confidently down the path."
+    },
+    {
+      "time": "3–4s",
+      "action": "They pass a sleeping crocodile, which opens ONE eye."
+    },
+    {
+      "time": "4–7s",
+      "action": "They freeze, then tiptoe backwards slowly in perfect sync."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "4–6s",
+      "speaker": "BUBLY",
+      "hindi": "बिल्कुल… गलत… रास्ता।",
+      "roman": "Bilkul… galat… raasta.",
+      "meaning": "Totally… wrong… way.",
+      "delivery": "whispering, frozen with fear",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.2
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Bouncy walking music",
+      "Music stops",
+      "\"Creeeak\" (eye opening)",
+      "\"plink plink plink\" tiptoe"
+    ],
+    "music": "Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Funny, a little nervous",
+  "continuity_notes": "From here on they have dried mud spots, not full mud.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a baby boy and a pig girl with dried mud spots marching on a jungle path, freezing next to a sleepy green crocodile that opens one eye, both tiptoeing backwards slowly, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide on the path, then a quick push in on the crocodile's eye. Action: (0–3s) They march confidently down the path. (3–4s) They pass a sleeping crocodile, which opens ONE eye. (4–7s) They freeze, then tiptoe backwards slowly in perfect sync. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering, frozen with fear) says in Hindi: \"बिल्कुल… गलत… रास्ता।\" Only the characters named speak; no narrator, no English speech. Sound effects: Bouncy walking music, Music stops, \"Creeeak\" (eye opening), \"plink plink plink\" tiptoe. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a baby boy and a pig girl with dried mud spots marching on a jungle path, freezing next to a sleepy green crocodile that opens one eye, both tiptoeing backwards slowly, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Wide on the path, then a quick push in on the crocodile's eye. Action: (0–3s) They march confidently down the path. (3–4s) They pass a sleeping crocodile, which opens ONE eye. (4–7s) They freeze, then tiptoe backwards slowly in perfect sync. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–6s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; whispering, frozen with fear) says in Hindi: \"Bilkul… galat… raasta.\" Only the characters named speak; no narrator, no English speech. Sound effects: Bouncy walking music, Music stops, \"Creeeak\" (eye opening), \"plink plink plink\" tiptoe. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

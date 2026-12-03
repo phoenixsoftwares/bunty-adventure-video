@@ -1,0 +1,102 @@
+{
+  "shot_id": "4A",
+  "title": "Stuck!",
+  "scene": {
+    "number": 4,
+    "title": "The Not-So-Soft Landing"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:28",
+    "end": "1:35"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/tall jungle tree/Treebranch_370e75f6.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "tall jungle tree",
+      "path": "assets/tall jungle tree/Treebranch_370e75f6.png"
+    },
+    {
+      "type": "asset",
+      "name": "huge pink parachute",
+      "path": "assets/huge pink parachute/parachute_48295285.png"
+    },
+    {
+      "type": "asset",
+      "name": "copycat monkey",
+      "path": "assets/copycat monkey/Monkey_5a915d65.png"
+    }
+  ],
+  "variation_needed": "Parachute stuck in tree + monkey upside down (variations)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    }
+  ],
+  "camera": "Start low looking up at the tree, then a medium shot of them dangling upside down.",
+  "timeline": [
+    {
+      "time": "0–2s",
+      "action": "The parachute snags on the top branches with a rip."
+    },
+    {
+      "time": "2–4s",
+      "action": "Bunty and Bubly swing upside down from the strings."
+    },
+    {
+      "time": "4–7s",
+      "action": "A monkey on the next branch stares, then hangs upside down by its tail and copies Bubly's face."
+    }
+  ],
+  "hindi_dialogue": [],
+  "audio": {
+    "sound_effects": [
+      "Fabric \"RRRIP… snag\"",
+      "Creaky swinging",
+      "Curious \"ooh-ooh?\"",
+      "Monkey sound \"Ooh-ooh?\" at 4–7s"
+    ],
+    "music": "Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D)."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Slapstick",
+  "continuity_notes": "This is the first time we see the copycat monkey. Remember him for 10B.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a pink tiger-face parachute tangled in a tall jungle tree, a baby boy and a pig girl dangling upside down from the strings, a cheeky brown monkey hanging upside down by its tail on the next branch copying their faces, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Start low looking up at the tree, then a medium shot of them dangling upside down. Action: (0–2s) The parachute snags on the top branches with a rip. (2–4s) Bunty and Bubly swing upside down from the strings. (4–7s) A monkey on the next branch stares, then hangs upside down by its tail and copies Bubly's face. No dialogue in this shot — nobody speaks. Sound effects: Fabric \"RRRIP… snag\", Creaky swinging, Curious \"ooh-ooh?\", Monkey sound \"Ooh-ooh?\" at 4–7s. Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a pink tiger-face parachute tangled in a tall jungle tree, a baby boy and a pig girl dangling upside down from the strings, a cheeky brown monkey hanging upside down by its tail on the next branch copying their faces, comedic. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: Start low looking up at the tree, then a medium shot of them dangling upside down. Action: (0–2s) The parachute snags on the top branches with a rip. (2–4s) Bunty and Bubly swing upside down from the strings. (4–7s) A monkey on the next branch stares, then hangs upside down by its tail and copies Bubly's face. No dialogue in this shot — nobody speaks. Sound effects: Fabric \"RRRIP… snag\", Creaky swinging, Curious \"ooh-ooh?\", Monkey sound \"Ooh-ooh?\" at 4–7s. Background music: Creaky comedy music for the dangling (4A–4B). Spa Lounge: a fake-relaxing soft bossa nova for the mud-spa joke (4C). A warm \"aww\" sting for the hug (4D). Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

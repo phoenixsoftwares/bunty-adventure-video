@@ -1,0 +1,34 @@
+{
+  "asset_name": "small round backpack",
+  "asset_type": "prop",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    1,
+    2,
+    3
+  ],
+  "description": "Bunty's \"Very Important Bag\". It's a small round backpack with a big red emergency button, and there's a parachute hidden inside.",
+  "image_settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "1024x1024",
+    "background": "plain light grey background (easy to cut out)",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a small round cartoon kids backpack, dark denim blue fabric with stitched seams, two short straps, one big shiny red push-button on the front, cute chunky proportions, front three-quarter view, isolated on plain light grey background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not scary, not realistic photo, no blur",
+  "variations": [
+    {
+      "name": "Button close-up",
+      "aspect_ratio": "1:1",
+      "prompt": "close-up of the big shiny red push-button on the small round denim backpack, glossy, inviting, dramatic light, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}

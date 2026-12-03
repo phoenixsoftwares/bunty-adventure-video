@@ -1,0 +1,26 @@
+{
+  "asset_name": "lake with duck",
+  "asset_type": "environment",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    3
+  ],
+  "description": "The jungle lake where the empty plane lands with a \"plop\", next to a grumpy duck.",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a calm turquoise jungle lake surrounded by trees, a small red cartoon propeller plane floating in the water with a splash, a grumpy cartoon duck nearby frowning, far wide shot, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": []
+}

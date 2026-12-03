@@ -1,0 +1,97 @@
+{
+  "shot_id": "2A",
+  "title": "Pbbbbt",
+  "scene": {
+    "number": 2,
+    "title": "Uh-Oh!"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "0:31",
+    "end": "0:38"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/aeroplane/plane_43c67baa.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane",
+      "path": "assets/aeroplane/plane_43c67baa.png"
+    },
+    {
+      "type": "asset",
+      "name": "jungle bird",
+      "path": "assets/jungle bird/bird_d7046bb9.png"
+    }
+  ],
+  "variation_needed": "Propeller stopped, smoke puffs (variation in aeroplane/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    }
+  ],
+  "camera": "Close on the propeller, then cut to outside the cabin window. Bunty and Bubly are inside, and a bird flies right next to the glass.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "The propeller sputters, coughs and goes \"pbbbbt\", then stops. A small puff of grey smoke comes out."
+    },
+    {
+      "time": "3–5s",
+      "action": "Silence."
+    },
+    {
+      "time": "5–7s",
+      "action": "A small green bird flies next to the window and stares at the two shocked faces inside. It blinks."
+    }
+  ],
+  "hindi_dialogue": [],
+  "audio": {
+    "sound_effects": [
+      "Sputter… cough… \"pbbbbt\"",
+      "Total silence",
+      "One cricket chirp",
+      "A tiny bird \"blink\" sound"
+    ],
+    "music": "Music stops dead on 2A (comic silence + one cricket). Panic Sting: fast tumbling strings and a slide whistle on 2B. A dramatic \"dun-dun!\" on 2C."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Silly panic",
+  "continuity_notes": "Both characters are seen through the window glass, frozen in shock.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of a tiny red plane's wooden propeller sputtering and stopping with a small puff of grey smoke, then a small round green and yellow bird flying beside the plane window staring at two shocked cartoon faces inside, comedic silence. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Close on the propeller, then cut to outside the cabin window. Bunty and Bubly are inside, and a bird flies right next to the glass. Action: (0–3s) The propeller sputters, coughs and goes \"pbbbbt\", then stops. A small puff of grey smoke comes out. (3–5s) Silence. (5–7s) A small green bird flies next to the window and stares at the two shocked faces inside. It blinks. No dialogue in this shot — nobody speaks. Sound effects: Sputter… cough… \"pbbbbt\", Total silence, One cricket chirp, A tiny bird \"blink\" sound. Background music: Music stops dead on 2A (comic silence + one cricket). Panic Sting: fast tumbling strings and a slide whistle on 2B. A dramatic \"dun-dun!\" on 2C. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of a tiny red plane's wooden propeller sputtering and stopping with a small puff of grey smoke, then a small round green and yellow bird flying beside the plane window staring at two shocked cartoon faces inside, comedic silence. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Close on the propeller, then cut to outside the cabin window. Bunty and Bubly are inside, and a bird flies right next to the glass. Action: (0–3s) The propeller sputters, coughs and goes \"pbbbbt\", then stops. A small puff of grey smoke comes out. (3–5s) Silence. (5–7s) A small green bird flies next to the window and stares at the two shocked faces inside. It blinks. No dialogue in this shot — nobody speaks. Sound effects: Sputter… cough… \"pbbbbt\", Total silence, One cricket chirp, A tiny bird \"blink\" sound. Background music: Music stops dead on 2A (comic silence + one cricket). Panic Sting: fast tumbling strings and a slide whistle on 2B. A dramatic \"dun-dun!\" on 2C. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

@@ -1,0 +1,70 @@
+{
+  "shot_id": "1A",
+  "title": "Over the Jungle",
+  "scene": {
+    "number": 1,
+    "title": "Up in the Sky"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "0:00",
+    "end": "0:07"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/aeroplane/plane_43c67baa.png",
+  "reference_images": [
+    {
+      "type": "asset",
+      "name": "aeroplane",
+      "path": "assets/aeroplane/plane_43c67baa.png"
+    }
+  ],
+  "variation_needed": "Plane flying above the jungle (variation in aeroplane/prompt.md)",
+  "characters": [],
+  "camera": "Wide establishing shot. Start inside the clouds, swoop down and forward until the plane is in the centre of the frame.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "The camera pushes through fluffy white clouds."
+    },
+    {
+      "time": "3–6s",
+      "action": "The tiny red plane buzzes into view over a huge broccoli-like jungle."
+    },
+    {
+      "time": "5–7s",
+      "action": "A small flock of birds flies past in the foreground."
+    }
+  ],
+  "hindi_dialogue": [],
+  "audio": {
+    "sound_effects": [
+      "Propeller \"brrrrr\"",
+      "Wind whoosh through the clouds",
+      "Birds chirping"
+    ],
+    "music": "Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Happy, bouncy, cosy",
+  "continuity_notes": "The characters are not visible yet. You can just see two small shapes through the plane's windows.",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. tiny chubby red propeller aeroplane flying over a vast green jungle that looks like broccoli, camera swooping down through fluffy white clouds, small birds flying past, bright sunny sky, wide establishing shot. No main characters in this shot. Camera: Wide establishing shot. Start inside the clouds, swoop down and forward until the plane is in the centre of the frame. Action: (0–3s) The camera pushes through fluffy white clouds. (3–6s) The tiny red plane buzzes into view over a huge broccoli-like jungle. (5–7s) A small flock of birds flies past in the foreground. No dialogue in this shot — nobody speaks. Sound effects: Propeller \"brrrrr\", Wind whoosh through the clouds, Birds chirping. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. tiny chubby red propeller aeroplane flying over a vast green jungle that looks like broccoli, camera swooping down through fluffy white clouds, small birds flying past, bright sunny sky, wide establishing shot. No main characters in this shot. Camera: Wide establishing shot. Start inside the clouds, swoop down and forward until the plane is in the centre of the frame. Action: (0–3s) The camera pushes through fluffy white clouds. (3–6s) The tiny red plane buzzes into view over a huge broccoli-like jungle. (5–7s) A small flock of birds flies past in the foreground. No dialogue in this shot — nobody speaks. Sound effects: Propeller \"brrrrr\", Wind whoosh through the clouds, Birds chirping. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

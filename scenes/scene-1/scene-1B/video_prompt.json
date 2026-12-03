@@ -1,0 +1,125 @@
+{
+  "shot_id": "1B",
+  "title": "Broccoli Trees",
+  "scene": {
+    "number": 1,
+    "title": "Up in the Sky"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "0:07",
+    "end": "0:17"
+  },
+  "duration_seconds": 10,
+  "duration_change": "8 sec (English) -> 10 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 10,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (2 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/aeroplane cabin/aeroplanecabin_291bd7d1.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane cabin",
+      "path": "assets/aeroplane cabin/aeroplanecabin_291bd7d1.png"
+    },
+    {
+      "type": "asset",
+      "name": "chips packet",
+      "path": "assets/chips packet/packetofchips_db2abe0a.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots."
+    }
+  ],
+  "camera": "Medium two-shot inside the cabin, facing the seats from the front. Bunty is by the window and Bubly is in the next seat.",
+  "timeline": [
+    {
+      "time": "0–4s",
+      "action": "Bunty's face is squished against the window, eyes big."
+    },
+    {
+      "time": "4–6s",
+      "action": "Bubly is crunching chips from a giant packet."
+    },
+    {
+      "time": "6–10s",
+      "action": "Bubly looks at her chips, then out the window, then back at her chips. She thinks hard."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–4s",
+      "speaker": "BUNTY",
+      "hindi": "बबली, देखो! पेड़ तो ब्रोकली जैसे लग रहे हैं!",
+      "roman": "Bubly, dekho! Ped toh broccoli jaise lag rahe hain!",
+      "meaning": "Bubly, look! The trees look like broccoli!",
+      "delivery": "excited, pointing",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 3.8
+    },
+    {
+      "time": "4–5.5s",
+      "speaker": "BUBLY",
+      "hindi": "म्म्म… ब्रोकली…",
+      "roman": "Mmm… broccoli…",
+      "meaning": "Mmm… broccoli…",
+      "delivery": "mouth full, dreamy",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 1.5
+    },
+    {
+      "time": "6–8.5s",
+      "speaker": "BUBLY",
+      "hindi": "अब तो मुझे पेड़ों की भूख लग गई।",
+      "roman": "Ab toh mujhe pedon ki bhookh lag gayi.",
+      "meaning": "Now I'm hungry for trees.",
+      "delivery": "serious, like it's a big discovery",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.5
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "CRUNCH CRUNCH",
+      "Soft propeller hum in the background"
+    ],
+    "music": "Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Happy, bouncy, cosy",
+  "continuity_notes": "Bubly's hat is on. Bunty's cap is on. The backpack is on Bunty's lap.",
+  "prompt": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. inside a tiny cosy red propeller plane cabin, a chubby baby boy in a denim cap and pink tiger tank top pressing his face against a round window, a round pig girl in safari hat and olive vest eating from a giant yellow chips packet in the next seat, warm sunlight, jungle visible outside. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Medium two-shot inside the cabin, facing the seats from the front. Bunty is by the window and Bubly is in the next seat. Action: (0–4s) Bunty's face is squished against the window, eyes big. (4–6s) Bubly is crunching chips from a giant packet. (6–10s) Bubly looks at her chips, then out the window, then back at her chips. She thinks hard. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–4s, BUNTY (bright, cute little boy voice, confident; excited, pointing) says in Hindi: \"बबली, देखो! पेड़ तो ब्रोकली जैसे लग रहे हैं!\" At 4–5.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; mouth full, dreamy) says in Hindi: \"म्म्म… ब्रोकली…\" At 6–8.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; serious, like it's a big discovery) says in Hindi: \"अब तो मुझे पेड़ों की भूख लग गई।\" Only the characters named speak; no narrator, no English speech. Sound effects: CRUNCH CRUNCH, Soft propeller hum in the background. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "10-second Pixar-style 3D animated shot for an Indian kids' cartoon. inside a tiny cosy red propeller plane cabin, a chubby baby boy in a denim cap and pink tiger tank top pressing his face against a round window, a round pig girl in safari hat and olive vest eating from a giant yellow chips packet in the next seat, warm sunlight, jungle visible outside. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean. Bunty: denim cap, pink tiger tank top, denim shorts, barefoot. Bubly: safari hat, olive vest, pink top, khaki shorts, pouch belt, brown boots. Camera: Medium two-shot inside the cabin, facing the seats from the front. Bunty is by the window and Bubly is in the next seat. Action: (0–4s) Bunty's face is squished against the window, eyes big. (4–6s) Bubly is crunching chips from a giant packet. (6–10s) Bubly looks at her chips, then out the window, then back at her chips. She thinks hard. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–4s, BUNTY (bright, cute little boy voice, confident; excited, pointing) says in Hindi: \"Bubly, dekho! Ped toh broccoli jaise lag rahe hain!\" At 4–5.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; mouth full, dreamy) says in Hindi: \"Mmm… broccoli…\" At 6–8.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; serious, like it's a big discovery) says in Hindi: \"Ab toh mujhe pedon ki bhookh lag gayi.\" Only the characters named speak; no narrator, no English speech. Sound effects: CRUNCH CRUNCH, Soft propeller hum in the background. Background music: Happy Flight Theme: bouncy ukulele and xylophone, light and cheerful. Starts on 1A and keeps going softly under the dialogue. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

@@ -1,0 +1,94 @@
+{
+  "shot_id": "5B",
+  "title": "North Is Everywhere",
+  "scene": {
+    "number": 5,
+    "title": "Lost in the Jungle"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "2:06",
+    "end": "2:14"
+  },
+  "duration_seconds": 8,
+  "duration_change": "7 sec (English) -> 8 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/jungle path/junglepath_757eb774.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "jungle path",
+      "path": "assets/jungle path/junglepath_757eb774.png"
+    },
+    {
+      "type": "asset",
+      "name": "compass",
+      "path": "assets/compass/compass_ab684984.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Close-up insert of the compass, then cut to Bubly's face.",
+  "timeline": [
+    {
+      "time": "0–2.5s",
+      "action": "Bubly proudly pulls the brass compass out of her belt pouch."
+    },
+    {
+      "time": "2.5–4.5s",
+      "action": "The needle spins round and round like a fan."
+    },
+    {
+      "time": "4.5–8s",
+      "action": "She shakes it and it spins faster. She squints at it."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "4–7s",
+      "speaker": "BUBLY",
+      "hindi": "ये कह रहा है… नॉर्थ… हर तरफ़ है!",
+      "roman": "Yeh keh raha hai… North… har taraf hai!",
+      "meaning": "It says… North… is everywhere!",
+      "delivery": "squinting, confused but sure",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 3.2
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Whirring \"zzzzzzzz\" like a fan"
+    ],
+    "music": "Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Funny, a little nervous",
+  "continuity_notes": "The compass stays in Bubly's pouch or hand for the rest of the episode.",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl in safari outfit proudly holding up a brass compass with a cute smiling face, the needle spinning very fast like a fan, her confused squinting face, jungle path background. Characters: Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up insert of the compass, then cut to Bubly's face. Action: (0–2.5s) Bubly proudly pulls the brass compass out of her belt pouch. (2.5–4.5s) The needle spins round and round like a fan. (4.5–8s) She shakes it and it spins faster. She squints at it. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squinting, confused but sure) says in Hindi: \"ये कह रहा है… नॉर्थ… हर तरफ़ है!\" Only the characters named speak; no narrator, no English speech. Sound effects: Whirring \"zzzzzzzz\" like a fan. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. pig girl in safari outfit proudly holding up a brass compass with a cute smiling face, the needle spinning very fast like a fan, her confused squinting face, jungle path background. Characters: Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up insert of the compass, then cut to Bubly's face. Action: (0–2.5s) Bubly proudly pulls the brass compass out of her belt pouch. (2.5–4.5s) The needle spins round and round like a fan. (4.5–8s) She shakes it and it spins faster. She squints at it. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 4–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; squinting, confused but sure) says in Hindi: \"Yeh keh raha hai… North… har taraf hai!\" Only the characters named speak; no narrator, no English speech. Sound effects: Whirring \"zzzzzzzz\" like a fan. Background music: Jungle Tiptoe: plucked strings (pizzicato) and bongos. It stops for the crocodile, then turns into tiptoe plinks. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

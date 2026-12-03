@@ -1,0 +1,160 @@
+{
+  "short_id": "short-2",
+  "title": "बंटी ने बचाया बबली को! 🪂😱",
+  "series": "Bunty & Bubly",
+  "based_on": "Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "duration_seconds": 15,
+  "idea": "The funniest action moment from Episode 1, squeezed into 15 seconds: the plane stops, Bubly panics, Bunty hits the button, and POOF, the pink parachute opens.",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 15,
+    "orientation": "portrait 9:16",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make 8 seconds, then use Extend for the remaining 7, or use Omni Flash."
+  },
+  "output": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane cabin",
+      "path": "assets/aeroplane cabin/aeroplanecabin_291bd7d1.png"
+    },
+    {
+      "type": "asset",
+      "name": "small round backpack",
+      "path": "assets/small round backpack/backpack_fbd9e49a.png"
+    },
+    {
+      "type": "asset",
+      "name": "huge pink parachute",
+      "path": "assets/huge pink parachute/parachute_48295285.png"
+    },
+    {
+      "type": "asset",
+      "name": "aeroplane",
+      "path": "assets/aeroplane/plane_43c67baa.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail."
+    }
+  ],
+  "look_in_short": "Clean, no mud. Bunty wears the small round denim backpack with the big red button.",
+  "location": "Inside the plane cabin, then the open sky above the broccoli jungle",
+  "timeline": [
+    {
+      "time": "0–1.5s",
+      "action": "Close-up through the cabin window: the propeller goes 'pbbbbt' and stops. Silence. Bubly's eyes go huge."
+    },
+    {
+      "time": "1.5–4.5s",
+      "action": "The plane tips down. Chips and hats float in the air. Bubly flaps her arms and screams her line."
+    },
+    {
+      "time": "4.5–6s",
+      "action": "Bunty, calm, catches a floating chip, eats it, then grabs Bubly's hand and they jump out of the open door."
+    },
+    {
+      "time": "6–8s",
+      "action": "Falling through the sky, Bubly hugging Bunty like a koala, eyes shut. Bunty slams the big red button on his backpack and shouts."
+    },
+    {
+      "time": "8–9s",
+      "action": "POOF! The huge pink tiger-face parachute bursts open above them. Soft bounce."
+    },
+    {
+      "time": "9–13s",
+      "action": "They float gently over the broccoli jungle. Bubly, eyes still shut, asks her question. Bunty answers. She opens one eye and smiles."
+    },
+    {
+      "time": "13–15s",
+      "action": "END CARD: see below."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "1.5–4.5s",
+      "speaker": "BUBLY",
+      "hindi": "मैं इतनी क्यूट हूँ, मुझे क्रैश नहीं होना!",
+      "roman": "Main itni cute hoon, mujhe crash nahi hona!",
+      "meaning": "I'm so cute, I don't want to crash!",
+      "delivery": "screaming, dramatic",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food"
+    },
+    {
+      "time": "6–8s",
+      "speaker": "BUNTY",
+      "hindi": "इमरजेंसी!",
+      "roman": "Emergency!",
+      "meaning": "Emergency!",
+      "delivery": "heroic shout, slamming the button",
+      "voice": "bright, cute little boy voice, confident"
+    },
+    {
+      "time": "9–11s",
+      "speaker": "BUBLY",
+      "hindi": "क्या हम स्वर्ग में हैं?",
+      "roman": "Kya hum swarg mein hain?",
+      "meaning": "Are we in heaven?",
+      "delivery": "soft, eyes shut",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food"
+    },
+    {
+      "time": "11–13s",
+      "speaker": "BUNTY",
+      "hindi": "नहीं, आसमान में!",
+      "roman": "Nahi, aasmaan mein!",
+      "meaning": "No, in the sky!",
+      "delivery": "matter-of-fact, smiling",
+      "voice": "bright, cute little boy voice, confident"
+    }
+  ],
+  "end_card": {
+    "time": "13–15s",
+    "duration_seconds": 2,
+    "text": "पूरा एपिसोड देखें 👉 चैनल पर!",
+    "background": "the two of them floating under the pink parachute, waving at the camera, over a soft blurred sky",
+    "text_style": "big bold rounded golden-yellow letters, dark brown outline, bouncy pop-in, top of frame",
+    "fallback": "If Flow misspells the Hindi, generate the short without the card text and add the text in your video editor for the last 2 seconds."
+  },
+  "audio": {
+    "sound_effects": [
+      "Propeller 'pbbbbt' then silence",
+      "Whoosh as the plane dips",
+      "Bubly's scream",
+      "Wind roar",
+      "'BOOP' button",
+      "Big 'POOF!' and soft 'BOING'",
+      "Gentle wind and flute",
+      "Cheerful 'ding' on the end card"
+    ],
+    "music": "Silence, then fast panic strings, then switches to a soft, floaty flute tune on the POOF."
+  },
+  "hook": "The propeller dying in the first second creates instant 'uh-oh' suspense, and Bubly's 'too cute to crash' line is the funny payoff.",
+  "prompt": "15-second vertical 9:16 YouTube Short, Pixar-style 3D animated cartoon for Indian kids, starring Bunty and Bubly. Location: Inside the plane cabin, then the open sky above the broccoli jungle. Characters: Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look: Clean, no mud. Bunty wears the small round denim backpack with the big red button. Framing: vertical 9:16, characters large and centred, close-ups, fast lively cuts. Action: (0–1.5s) Close-up through the cabin window: the propeller goes 'pbbbbt' and stops. Silence. Bubly's eyes go huge. (1.5–4.5s) The plane tips down. Chips and hats float in the air. Bubly flaps her arms and screams her line. (4.5–6s) Bunty, calm, catches a floating chip, eats it, then grabs Bubly's hand and they jump out of the open door. (6–8s) Falling through the sky, Bubly hugging Bunty like a koala, eyes shut. Bunty slams the big red button on his backpack and shouts. (8–9s) POOF! The huge pink tiger-face parachute bursts open above them. Soft bounce. (9–13s) They float gently over the broccoli jungle. Bubly, eyes still shut, asks her question. Bunty answers. She opens one eye and smiles. END CARD (13–15s): The shot changes to the two of them floating under the pink parachute, waving at the camera, over a soft blurred sky. At the top of the frame, big bold Hindi text appears with a bouncy pop-in animation, in thick rounded golden-yellow letters with a dark brown outline, spelled exactly: \"पूरा एपिसोड देखें 👉 चैनल पर!\" — Devanagari script, correct spelling, very easy to read. The pointing-hand emoji 👉 sits between the words. This is the ONLY text in the video. No speech during the card. DIALOGUE — spoken in HINDI only, word for word exactly as written, accurate lip-sync, natural Indian Hindi accent, clear for kids: At 1.5–4.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; screaming, dramatic) says in Hindi: \"मैं इतनी क्यूट हूँ, मुझे क्रैश नहीं होना!\" At 6–8s, BUNTY (bright, cute little boy voice, confident; heroic shout, slamming the button) says in Hindi: \"इमरजेंसी!\" At 9–11s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; soft, eyes shut) says in Hindi: \"क्या हम स्वर्ग में हैं?\" At 11–13s, BUNTY (bright, cute little boy voice, confident; matter-of-fact, smiling) says in Hindi: \"नहीं, आसमान में!\" No narrator, no English speech. Sound effects: Propeller 'pbbbbt' then silence, Whoosh as the plane dips, Bubly's scream, Wind roar, 'BOOP' button, Big 'POOF!' and soft 'BOING', Gentle wind and flute, Cheerful 'ding' on the end card. Music: Silence, then fast panic strings, then switches to a soft, floaty flute tune on the POOF. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, very expressive cartoon faces, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no subtitles. The only on-screen text allowed is the end card title.",
+  "prompt_roman_backup": "15-second vertical 9:16 YouTube Short, Pixar-style 3D animated cartoon for Indian kids, starring Bunty and Bubly. Location: Inside the plane cabin, then the open sky above the broccoli jungle. Characters: Bunty: a chubby cheerful baby boy, big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, olive-khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look: Clean, no mud. Bunty wears the small round denim backpack with the big red button. Framing: vertical 9:16, characters large and centred, close-ups, fast lively cuts. Action: (0–1.5s) Close-up through the cabin window: the propeller goes 'pbbbbt' and stops. Silence. Bubly's eyes go huge. (1.5–4.5s) The plane tips down. Chips and hats float in the air. Bubly flaps her arms and screams her line. (4.5–6s) Bunty, calm, catches a floating chip, eats it, then grabs Bubly's hand and they jump out of the open door. (6–8s) Falling through the sky, Bubly hugging Bunty like a koala, eyes shut. Bunty slams the big red button on his backpack and shouts. (8–9s) POOF! The huge pink tiger-face parachute bursts open above them. Soft bounce. (9–13s) They float gently over the broccoli jungle. Bubly, eyes still shut, asks her question. Bunty answers. She opens one eye and smiles. END CARD (13–15s): The shot changes to the two of them floating under the pink parachute, waving at the camera, over a soft blurred sky. At the top of the frame, big bold Hindi text appears with a bouncy pop-in animation, in thick rounded golden-yellow letters with a dark brown outline, spelled exactly: \"पूरा एपिसोड देखें 👉 चैनल पर!\" — Devanagari script, correct spelling, very easy to read. The pointing-hand emoji 👉 sits between the words. This is the ONLY text in the video. No speech during the card. DIALOGUE — spoken in HINDI only, word for word exactly as written, accurate lip-sync, natural Indian Hindi accent, clear for kids: At 1.5–4.5s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; screaming, dramatic) says in Hindi: \"Main itni cute hoon, mujhe crash nahi hona!\" At 6–8s, BUNTY (bright, cute little boy voice, confident; heroic shout, slamming the button) says in Hindi: \"Emergency!\" At 9–11s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; soft, eyes shut) says in Hindi: \"Kya hum swarg mein hain?\" At 11–13s, BUNTY (bright, cute little boy voice, confident; matter-of-fact, smiling) says in Hindi: \"Nahi, aasmaan mein!\" No narrator, no English speech. Sound effects: Propeller 'pbbbbt' then silence, Whoosh as the plane dips, Bubly's scream, Wind roar, 'BOOP' button, Big 'POOF!' and soft 'BOING', Gentle wind and flute, Cheerful 'ding' on the end card. Music: Silence, then fast panic strings, then switches to a soft, floaty flute tune on the POOF. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, very expressive cartoon faces, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no subtitles. The only on-screen text allowed is the end card title.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, subtitles, captions, misspelled Hindi text, extra text, English text, English speech, wrong language, realistic photo, live action, scary, dark, violence, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, horizontal framing",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge or sparkle icon. The only on-screen text is the end card."
+}

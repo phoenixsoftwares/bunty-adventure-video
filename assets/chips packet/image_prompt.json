@@ -1,0 +1,33 @@
+{
+  "asset_name": "chips packet",
+  "asset_type": "prop",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    1,
+    2
+  ],
+  "description": "Bubly's giant packet of chips. The chips float around the cabin when the plane dips.",
+  "image_settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "1024x1024",
+    "background": "plain light grey background (easy to cut out)",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "a giant crinkly cartoon snack packet of potato chips, bright yellow and orange packaging with a simple smiley potato drawing and no words, opened top with golden chips peeking out, isolated on plain light grey background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not scary, not realistic photo, no blur",
+  "variations": [
+    {
+      "name": "Floating chips",
+      "aspect_ratio": "1:1",
+      "prompt": "a few golden potato chips floating in mid-air, isolated on plain light background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}

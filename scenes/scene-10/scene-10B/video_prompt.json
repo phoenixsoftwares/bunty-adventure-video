@@ -1,0 +1,102 @@
+{
+  "shot_id": "10B",
+  "title": "Someone Is Watching",
+  "scene": {
+    "number": 10,
+    "title": "To Be Continued…"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "3:56",
+    "end": "4:03"
+  },
+  "duration_seconds": 7,
+  "duration_change": "7 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 7,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/jungle path/junglepath_757eb774.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "jungle path",
+      "path": "assets/jungle path/junglepath_757eb774.png"
+    },
+    {
+      "type": "asset",
+      "name": "copycat monkey",
+      "path": "assets/copycat monkey/Monkey_5a915d65.png"
+    },
+    {
+      "type": "asset",
+      "name": "chips packet",
+      "path": "assets/chips packet/packetofchips_db2abe0a.png"
+    }
+  ],
+  "variation_needed": "Monkey spying behind bush (variation in copycat monkey/prompt.md)",
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "The camera pulls back high over the jungle, then dips down to a bush.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "Wide: Bunty and Bubly are tiny figures walking off into the jungle."
+    },
+    {
+      "time": "3–6s",
+      "action": "Dip down: the monkey peeks out of a bush, holding Bubly's chips packet. He crunches a chip and grins."
+    },
+    {
+      "time": "6–7s",
+      "action": "Title card."
+    }
+  ],
+  "hindi_dialogue": [],
+  "audio": {
+    "sound_effects": [
+      "Sneaky music",
+      "One loud \"CRUNCH\"",
+      "Ending sting",
+      "Monkey sound \"Hee-hee!\" at 4–6s"
+    ],
+    "music": "Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Heroic, then sneaky",
+  "continuity_notes": "TITLE CARD: \"To be continued… Episode 2: Follow the Map!\"",
+  "prompt": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a cheeky brown monkey peeking out from behind a big green jungle bush at golden sunset, holding a yellow chips packet and crunching a chip with a sneaky grin, two tiny figures walking away in the background. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: The camera pulls back high over the jungle, then dips down to a bush. Action: (0–3s) Wide: Bunty and Bubly are tiny figures walking off into the jungle. (3–6s) Dip down: the monkey peeks out of a bush, holding Bubly's chips packet. He crunches a chip and grins. (6–7s) Title card. No dialogue in this shot — nobody speaks. Sound effects: Sneaky music, One loud \"CRUNCH\", Ending sting, Monkey sound \"Hee-hee!\" at 4–6s. Background music: Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "7-second Pixar-style 3D animated shot for an Indian kids' cartoon. a cheeky brown monkey peeking out from behind a big green jungle bush at golden sunset, holding a yellow chips packet and crunching a chip with a sneaky grin, two tiny figures walking away in the background. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: The camera pulls back high over the jungle, then dips down to a bush. Action: (0–3s) Wide: Bunty and Bubly are tiny figures walking off into the jungle. (3–6s) Dip down: the monkey peeks out of a bush, holding Bubly's chips packet. He crunches a chip and grins. (6–7s) Title card. No dialogue in this shot — nobody speaks. Sound effects: Sneaky music, One loud \"CRUNCH\", Ending sting, Monkey sound \"Hee-hee!\" at 4–6s. Background music: Adventure Theme: a heroic version of the Happy Flight Theme with brass. It turns into Sneaky Monkey (bassoon and plucked strings) for 10B, then the ending sting. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

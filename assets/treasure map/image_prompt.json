@@ -1,0 +1,33 @@
+{
+  "asset_name": "treasure map",
+  "asset_type": "prop",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    9,
+    10
+  ],
+  "description": "An old rolled paper map tied with red string. It shows a dotted path past a waterfall and a monkey-head mountain to a big red X.",
+  "image_settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "1024x1024",
+    "background": "plain light grey background (easy to cut out)",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "an old rolled-up parchment scroll tied with a red string bow, aged yellowed paper, isolated on plain light grey background, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not scary, not realistic photo, no blur",
+  "variations": [
+    {
+      "name": "Unrolled map",
+      "aspect_ratio": "1:1",
+      "prompt": "an old unrolled cartoon treasure map on aged parchment, hand-drawn jungle trees, a dotted path winding past a waterfall and a mountain shaped like a monkey's head, ending at a big red X, no words, top-down view, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}

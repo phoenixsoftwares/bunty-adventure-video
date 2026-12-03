@@ -1,0 +1,130 @@
+{
+  "shot_id": "3C",
+  "title": "Are We in Heaven?",
+  "scene": {
+    "number": 3,
+    "title": "Bunty the Hero"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "1:13",
+    "end": "1:21"
+  },
+  "duration_seconds": 8,
+  "duration_change": "8 sec (unchanged)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 8,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes 4, 6 or 8 second clips. Use 8 seconds."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/huge pink parachute/parachute_48295285.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "character",
+      "name": "Bubly",
+      "path": "characters/bubli_75bf559d.png"
+    },
+    {
+      "type": "asset",
+      "name": "huge pink parachute",
+      "path": "assets/huge pink parachute/parachute_48295285.png"
+    },
+    {
+      "type": "asset",
+      "name": "butterfly",
+      "path": "assets/butterfly/butterfly_00ff63d9.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    },
+    {
+      "name": "Bubly",
+      "description": "Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail.",
+      "look_in_shot": "Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back."
+    }
+  ],
+  "camera": "A gentle medium shot that slowly drifts around them while they float.",
+  "timeline": [
+    {
+      "time": "0–2s",
+      "action": "They float slowly. Bubly's eyes are still shut."
+    },
+    {
+      "time": "2–4s",
+      "action": "Bunty answers her."
+    },
+    {
+      "time": "4–6s",
+      "action": "Bubly opens one eye, sees the view and smiles."
+    },
+    {
+      "time": "6–8s",
+      "action": "A butterfly lands on her nose and she giggles."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "0–1s",
+      "speaker": "BUBLY",
+      "hindi": "क्या हम स्वर्ग में हैं?",
+      "roman": "Kya hum swarg mein hain?",
+      "meaning": "Are we in heaven?",
+      "delivery": "soft, eyes shut",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 1.2
+    },
+    {
+      "time": "2–4.5s",
+      "speaker": "BUNTY",
+      "hindi": "नहीं, आसमान में हैं। आँखें खोलो!",
+      "roman": "Nahi, aasmaan mein hain. Aankhen kholo!",
+      "meaning": "No, we're in the sky. Open your eyes!",
+      "delivery": "matter-of-fact",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 2.7
+    },
+    {
+      "time": "5–7s",
+      "speaker": "BUBLY",
+      "hindi": "ऊऊऊह… (हँसी)",
+      "roman": "Ooooh… (giggles)",
+      "meaning": "Ooooh… (giggles)",
+      "delivery": "amazed, then a little giggle",
+      "voice": "big, dramatic girl voice, squeaky when scared, dreamy about food",
+      "approx_seconds": 2.1
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Soft wind",
+      "Butterfly wing flutter",
+      "A tiny giggle"
+    ],
+    "music": "Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Rush, then calm and magical",
+  "continuity_notes": "The butterfly is the same one as in butterfly/.",
+  "prompt": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl floating gently under a huge pink tiger-face parachute above a green jungle, the pig girl opening one eye and smiling, a cute blue and orange butterfly landing on her pink snout, peaceful sky. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: A gentle medium shot that slowly drifts around them while they float. Action: (0–2s) They float slowly. Bubly's eyes are still shut. (2–4s) Bunty answers her. (4–6s) Bubly opens one eye, sees the view and smiles. (6–8s) A butterfly lands on her nose and she giggles. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–1s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; soft, eyes shut) says in Hindi: \"क्या हम स्वर्ग में हैं?\" At 2–4.5s, BUNTY (bright, cute little boy voice, confident; matter-of-fact) says in Hindi: \"नहीं, आसमान में हैं। आँखें खोलो!\" At 5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; amazed, then a little giggle) says in Hindi: \"ऊऊऊह… (हँसी)\" Only the characters named speak; no narrator, no English speech. Sound effects: Soft wind, Butterfly wing flutter, A tiny giggle. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "8-second Pixar-style 3D animated shot for an Indian kids' cartoon. baby boy and pig girl floating gently under a huge pink tiger-face parachute above a green jungle, the pig girl opening one eye and smiling, a cute blue and orange butterfly landing on her pink snout, peaceful sky. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Bubly: a round rosy pink pig girl, brown bob haircut, pink pig ears poking out of a khaki safari pith hat, olive safari vest over a pink top, khaki shorts with a brown belt full of small pouches, brown lace-up boots, curly pink tail. Look in this shot: Clean, clothes and hair blowing in the wind. Bunty wears the round denim backpack on his back. Camera: A gentle medium shot that slowly drifts around them while they float. Action: (0–2s) They float slowly. Bubly's eyes are still shut. (2–4s) Bunty answers her. (4–6s) Bubly opens one eye, sees the view and smiles. (6–8s) A butterfly lands on her nose and she giggles. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 0–1s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; soft, eyes shut) says in Hindi: \"Kya hum swarg mein hain?\" At 2–4.5s, BUNTY (bright, cute little boy voice, confident; matter-of-fact) says in Hindi: \"Nahi, aasmaan mein hain. Aankhen kholo!\" At 5–7s, BUBLY (big, dramatic girl voice, squeaky when scared, dreamy about food; amazed, then a little giggle) says in Hindi: \"Ooooh… (giggles)\" Only the characters named speak; no narrator, no English speech. Sound effects: Soft wind, Butterfly wing flutter, A tiny giggle. Background music: Wind and rushing strings on 3A. On the POOF in 3B, switch to the Floaty Sky Waltz: soft flute and harp. Short comedy stinger on the duck in 3D. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

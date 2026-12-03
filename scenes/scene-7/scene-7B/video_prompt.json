@@ -1,0 +1,95 @@
+{
+  "shot_id": "7B",
+  "title": "The Riddle",
+  "scene": {
+    "number": 7,
+    "title": "The Wooden Chest"
+  },
+  "episode": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "language": "Hindi",
+  "time_in_episode": {
+    "start": "2:45",
+    "end": "2:57"
+  },
+  "duration_seconds": 12,
+  "duration_change": "8 sec (English) -> 12 sec (Hindi)",
+  "google_flow_settings": {
+    "model": "Omni Flash",
+    "generation_length_seconds": 12,
+    "orientation": "landscape 16:9",
+    "if_using_veo_3_1": "Veo 3.1 makes at most 8 seconds per clip. Make the first 8 seconds, then use Extend for the rest (4 sec), or use Omni Flash instead."
+  },
+  "output": {
+    "resolution": "640x360",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "watermark": false,
+    "subtitles": false
+  },
+  "start_frame_suggestion": "assets/wooden chest/Woodenchest_846fbe63.png",
+  "reference_images": [
+    {
+      "type": "character",
+      "name": "Bunty",
+      "path": "characters/WhatsApp_Image_2026-11-20_at_2.21.59_4d246742.jpg"
+    },
+    {
+      "type": "asset",
+      "name": "wooden chest",
+      "path": "assets/wooden chest/Woodenchest_846fbe63.png"
+    },
+    {
+      "type": "asset",
+      "name": "room with chest",
+      "path": "assets/room with chest/room_with_chest_494cf9b0.png"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bunty",
+      "description": "Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot.",
+      "look_in_shot": "Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch."
+    }
+  ],
+  "camera": "Close-up on the lid, then a close-up on the three buttons.",
+  "timeline": [
+    {
+      "time": "0–3s",
+      "action": "The swirls on the lid glow and the riddle text appears (added in editing)."
+    },
+    {
+      "time": "3–9s",
+      "action": "Bunty reads slowly, pointing at each word."
+    },
+    {
+      "time": "9–12s",
+      "action": "The camera shows the three buttons: elephant, monkey, crocodile."
+    }
+  ],
+  "hindi_dialogue": [
+    {
+      "time": "1–10s",
+      "speaker": "BUNTY",
+      "hindi": "ट्रंक है मेरा, पर सामान नहीं,\nकान हैं बड़े, पर सुनता नहीं,\nमेरी तस्वीर दबाओ — संदूक खुलेगा यहीं!",
+      "roman": "Trunk hai mera, par saamaan nahi,\nKaan hain bade, par sunta nahi,\nMeri tasveer dabaao — sandook khulega yahin!",
+      "meaning": "I have a trunk, but no luggage,\nI have big ears, but I don't listen,\nPress my picture — the chest will open right here!",
+      "delivery": "reading slowly like a poem, a small pause after each line",
+      "voice": "bright, cute little boy voice, confident",
+      "approx_seconds": 9.2
+    }
+  ],
+  "audio": {
+    "sound_effects": [
+      "Soft magical hum",
+      "A twinkle on each line"
+    ],
+    "music": "Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows."
+  },
+  "style": "Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look",
+  "mood": "Mysterious, magical",
+  "continuity_notes": "Editing: animate the riddle in glowing gold text, one line at a time as Bunty reads.",
+  "prompt": "12-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of an old wooden chest lid with glowing golden swirl carvings, a baby boy pointing and reading, then close-up of three round carved wooden buttons showing an elephant, a monkey and a crocodile. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up on the lid, then a close-up on the three buttons. Action: (0–3s) The swirls on the lid glow and the riddle text appears (added in editing). (3–9s) Bunty reads slowly, pointing at each word. (9–12s) The camera shows the three buttons: elephant, monkey, crocodile. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 1–10s, BUNTY (bright, cute little boy voice, confident; reading slowly like a poem, a small pause after each line) says in Hindi: \"ट्रंक है मेरा, पर सामान नहीं, / कान हैं बड़े, पर सुनता नहीं, / मेरी तस्वीर दबाओ — संदूक खुलेगा यहीं!\" Only the characters named speak; no narrator, no English speech. Sound effects: Soft magical hum, A twinkle on each line. Background music: Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. The chest lid shows only glowing swirl carvings — no letters or words on it (the riddle text is added later in editing). No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "prompt_roman_backup": "12-second Pixar-style 3D animated shot for an Indian kids' cartoon. close-up of an old wooden chest lid with glowing golden swirl carvings, a baby boy pointing and reading, then close-up of three round carved wooden buttons showing an elephant, a monkey and a crocodile. Characters: Bunty: a chubby cheerful baby boy (about 2 years old in look), big brown eyes, small red tilak dot on his forehead, faded dark-blue denim baseball cap, pink sleeveless tank top with a cute tiger-cub print, dark denim shorts, barefoot. Look in this shot: Light dried mud spots on clothes, faces and legs (not fully covered any more). Bunty still wears the flat, empty backpack. The compass is in Bubly's belt pouch. Camera: Close-up on the lid, then a close-up on the three buttons. Action: (0–3s) The swirls on the lid glow and the riddle text appears (added in editing). (3–9s) Bunty reads slowly, pointing at each word. (9–12s) The camera shows the three buttons: elephant, monkey, crocodile. DIALOGUE — spoken in HINDI only, word for word exactly as written, with accurate lip-sync, natural Indian Hindi accent, clear and slow enough for kids: At 1–10s, BUNTY (bright, cute little boy voice, confident; reading slowly like a poem, a small pause after each line) says in Hindi: \"Trunk hai mera, par saamaan nahi, / Kaan hain bade, par sunta nahi, / Meri tasveer dabaao — sandook khulega yahin!\" Only the characters named speak; no narrator, no English speech. Sound effects: Soft magical hum, A twinkle on each line. Background music: Temple Mystery gets softer and echoey. A magical hum and twinkles while the riddle glows. Style: Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, cute and friendly kid-safe look, smooth animation, consistent character design. The chest lid shows only glowing swirl carvings — no letters or words on it (the riddle text is added later in editing). No watermark, no logo, no AI badge, no sparkle icon, no text or subtitles on screen.",
+  "negative_prompt": "watermark, logo, AI badge, sparkle icon, signature, text, subtitles, captions, letters on objects, realistic photo, live action, scary, dark, violence, blood, extra limbs, extra fingers, deformed faces, changing character design, flickering, blurry, low quality, English speech, wrong language, subtitles in any language",
+  "watermark_instruction": "Do NOT add any watermark, logo, AI badge, sparkle icon, subtitles or on-screen text to this video."
+}

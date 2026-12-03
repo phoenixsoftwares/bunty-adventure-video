@@ -1,0 +1,20 @@
+# Bunty & Bubly — only push prompts and notes.
+# Everything is ignored by default, then only the file types below are allowed back in.
+
+# 1. Ignore everything
+*
+
+# 2. Allow git to look inside folders
+!*/
+
+# 3. Allow prompts and notes
+!*.md
+!*.json
+!.gitignore
+
+# Everything else stays on your computer only, for example:
+#   images:  .png .jpg .jpeg .webp
+#   video:   .mp4 .mov
+#   audio:   .mp3 .wav
+#   editor:  .mlt (Shotcut projects) and the output/ and temp/ folders
+# To push another file type, add a line like:  !*.mlt

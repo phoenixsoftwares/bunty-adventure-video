@@ -1,0 +1,33 @@
+{
+  "asset_name": "old stone building",
+  "asset_type": "environment",
+  "project": "Bunty & Bubly - Episode 1: The Jungle Chest",
+  "used_in_scenes": [
+    6,
+    10
+  ],
+  "description": "An old crumbling stone temple in a jungle clearing, covered in vines and moss, with stone elephants guarding the door.",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "background": "full scene background",
+    "contains_characters": false
+  },
+  "style": {
+    "art_style": "Pixar-style 3D animation",
+    "shapes": "soft rounded shapes, cute toy-like proportions",
+    "lighting": "warm cinematic lighting",
+    "colors": "rich saturated colours",
+    "rendering": "subsurface scattering, highly detailed textures, 8k render",
+    "mood": "cute, friendly, funny, kid-safe"
+  },
+  "prompt": "an ancient crumbling stone temple in a sunny jungle clearing, covered in green vines and moss, carved stone walls, a big dark arched doorway in the middle, two stone elephant statues on each side of the door, golden sunbeams, magical mood, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render",
+  "negative_prompt": "no people, no characters, no text, no watermark, no logo, not dark or scary, not realistic photo",
+  "variations": [
+    {
+      "name": "Sunset",
+      "aspect_ratio": "16:9",
+      "prompt": "the same ancient vine-covered stone temple at golden sunset, warm orange sky, long shadows, 16:9, Pixar-style 3D animation, soft rounded shapes, warm cinematic lighting, rich saturated colours, subsurface scattering, highly detailed textures, cute and friendly kid-safe look, 8k render"
+    }
+  ]
+}
